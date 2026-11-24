@@ -1001,21 +1001,11 @@
     "Wink": {
       "Share": [{
         "duration": "1 Month",
-        "price": "7,000 Kyats"
-      }, {
-        "duration": "1 Year",
-        "price": "50,000 Kyats"
+        "price": "7,500 Kyats"
       }],
       "Private VIP": [{
-        "duration": "1 Week",
-        "price": "Out Of Stock"
-      }, {
         "duration": "1 Month",
         "price": "18,000 Kyats"
-      }],
-      "Private VIP Plus": [{
-        "duration": "1 Week",
-        "price": "Out Of Stock"
       }],
       "Private (Own Mail)": [{
         "duration": "1 Month",
@@ -1024,21 +1014,18 @@
     },
     "Meitu": {
       "Private": [{
-        "duration": "1 Week",
-        "price": "Out Of Stocks"
-      }, {
         "duration": "1 Month",
-        "price": "19,000 Kyats"
+        "price": "21,000 Kyats"
       }],
       "OwnMail": [{
         "duration": "1 Month",
-        "price": "21,000 Kyats"
+        "price": "22,000 Kyats"
       }]
     },
     "PicsArt": {
       "Private": [{
         "duration": "3 Days",
-        "price": "1,500 Kyats"
+        "price": "Out Of Stock"
       }, {
         "duration": "1 Week",
         "price": "3,000 Kyats"
@@ -1057,18 +1044,11 @@
        "price": "5,000 Kyats"
      }],
      "OwnMail Private Business": [{
-        "duration": "1 Week",
-        "price": "Out Of Stock"
-      }, {
         "duration": "1 Month",
         "price": "6,000 Kyats"
       }, {
         "duration": "3 Months",
         "price": "18,000 Kyats"
-      }],
-      "Private Pro": [{
-        "duration": "1 Week",
-        "price": "Out Of Stock"
       }]
    },
     "PhotoRoom": {
@@ -1092,8 +1072,8 @@
     },
     "Express Vpn": {
       "Private": [{
-        "duration": "3 Days",
-        "price": "1,500 Kyats"
+        "duration": "3 Months",
+        "price": "35,000 Kyats"
       }]
     },
     "NordVpn": {
@@ -1490,11 +1470,8 @@
     },
     "YouTube Premium": {
       "Private": [{
-        "duration": "1 Month",
-        "price": "Out Of Stock"
-      }, {
-        "duration": "2 Months",
-        "price": "16,000 Kyats"
+        "duration": "3 Months",
+        "price": "22,000 Kyats"
       }],
       "OwnMail": [{
         "duration": "3 Months",
@@ -1503,16 +1480,13 @@
     },
      "YouTube Music": {
       "Private": [{
-        "duration": "1 Month",
-        "price": "Out Of Stock"
-      }, {
-        "duration": "2 Months",
-        "price": "16,000 Kyats"
+        "duration": "3 Months",
+        "price": "22,000 Kyats"
       }],
       "OwnMail": [{
         "duration": "3 Months",
         "price": "18,000 Kyats"
-      }] 
+      }]
     },
      "Tidal Music": {
       "Private": [{
@@ -1533,20 +1507,20 @@
       }],
       "Login": [{
         "duration": "1 Month",
-        "price": "Out Of Stock"
+        "price": "25,000 Kyats"
       }, {
         "duration": "1 Year",
         "price": "Out Of Stock"
       }],
       "Gift Plan": [{
         "duration": "3 Months",
-        "price": "63,000 Kyats"
+        "price": "69,900 Kyats"
       }, {
         "duration": "6 Months",
-        "price": "83,000 Kyats"
+        "price": "91,400 Kyats"
       }, {
         "duration": "12 Months",
-        "price": "144,500 Kyats"
+        "price": "161,700 Kyats"
       }],
       "Link Plan": [{
         "duration": "3 Months",
@@ -1567,15 +1541,15 @@
 
   "Private Nitro": [{
     "duration": "1 Month",
-    "price": "29,500 Kyats"
+    "price": "35,500 Kyats"
   }, {
     "duration": "12 Months",
-    "price": "299,500 Kyats"
+    "price": "355,000 Kyats"
   }],
 
   "Private Basic": [{
     "duration": "1 Month",
-    "price": "15,000 Kyats"
+    "price": "19,500 Kyats"
   }],
 
   "Sever Boost": [{
@@ -1589,7 +1563,7 @@
     "Perplexity Ai": {
       "Share": [{
         "duration": "1 Week",
-        "price": "6,000 Kyats"
+        "price": "Out Of Stock"
       }],
       "Private": [{
         "duration": "1 Week",
@@ -1674,11 +1648,11 @@
     "TradingView": {
       "Private Plus": [{
          "duration": "1 Month",
-         "price": "25,000 Kyats"
+         "price": "Out Of Stock"
       }],
         "Private Premium": [{
         "duration": "1 Month",
-        "price": "30,000 Kyats"
+        "price": "Out Of Stock"
       }]
     },
     "Smule": {
@@ -2105,8 +2079,8 @@
 },
     "LightRoom": {
       "Share": [{
-        "duration": "1 Month",
-        "price": "10,000 Kyats"
+        "duration": "6 Months",
+        "price": "30,000 Kyats"
       }],
       "App&Web Private": [{
         "duration": "4 Months",
@@ -2188,10 +2162,10 @@
     "Telegram Star": {
       "Stars": [{
         "duration": "50 Stars",
-        "price": "4,200 Kyats"
+        "price": "4,400 Kyats"
       }, {
         "duration": "100 Stars",
-        "price": "8,400 Kyats"
+        "price": "8,800 Kyats"
       }]
     },
     "Google Play Gift Card": {
@@ -2474,13 +2448,13 @@
 "Apple United States": {
   "United States (USD)": [{
         "duration": "$2",
-        "price": "10,500 Kyats"
+        "price": "12,000 Kyats"
       }, {
         "duration": "$5",
-        "price": "26,250 Kyats"
+        "price": "30,000 Kyats"
       }, {
         "duration": "$10",
-        "price": "52,000 Kyats"
+        "price": "60,000 Kyats"
       }]
 },
 "Apple Japan": {
@@ -3656,7 +3630,7 @@ const popupTextByProduct = {
     steps: [
     "ဒီ API က Global API Type ပါ။ ဒီ Category ထဲမာပါတဲ့ ChatGpt, Claude, DeepSeek, Qwen အကုန်လုံးကတူတူပါပဲ။ အဲ့တာကြောင့်ဈေးတေတူနေတာပါ။ Global API တေက ကိုယ်ဝယ်ထားတဲ့ Credit ကို Time Limit 30 Days အတွင်းသုံးရတာပါ။ For example ခု ကိုယ်က Credits 10,000 ဝယ်လိုက်ပီဆိုရင် အဲ့တာကကိုယ်မသုံးမချင်း မကုန်ပါဘူး 30 ရက်မြောက်နေ့ထိမသုံးပဲထားရင်တော့သူ့ဘသူကုန်သွားမာမျိုးကိုပြောတာပါ။",
     "ဒီ Global API ထဲမာ ChatGpt ရဲ့ GPT 6 Astra, 5.6 Luna,Sol,Terra, 5.4, 5.5 အပြင် Claude Fable 5.1 & 5, Opus (5, 4.8, 4.7, 4.6,), Sonnet (5, 4.6,), Haiku (4.5), DeepSeek ရဲ့ V4 Pro, V4.1~V4 Flash, Qwen ရဲ့ Max, Plus, Flash, Coder Plus, Kimi ရဲ့ K3, K2.7 Code နဲ့ GLM ရဲ့ 5.1, 5.2, 5.3, 5 Turbo တေလဲအကုန်ပါပါတယ်။",
-    "Credit Cost တေသိချင်ရင် Admin ကိုမေးကြည့်လို့ရပါတယ်။ Desktop Device တေမာပဲ VS Code နဲ့တွဲသုံးရမာပါ။ Laptop or PC တခုထဲကသုံးရတာမျိုးမဟုတ်ဘူး Multiple Laptop and PC API setup ပီးသုံးလိုရပါတယ်။ 10 Devices ထိသုံးလို့ရပေမဲ့ တချိန်ထဲတူတူသုံးတာကတော့ 5 Devices ပဲသုံးလို့ရပါတယ်။ ဟိုလို Claude Website မာသုံးရတဲ့အကောင့်လဲမဟုတ်ပါဘူး။ ကိုယ့် VS Code account ထဲမာ API ထည့်ပီးသုံးရတာမျိုးပါ။"
+    "Credit Cost တေသိချင်ရင် Admin ကိုမေးကြည့်လို့ရပါတယ်။ Desktop Device တေမာပဲ VS Code နဲ့တွဲသုံးရမာပါ။ Laptop or PC တခုထဲကသုံးရတာမျိုးမဟုတ်ဘူး Multiple Laptop and PC API setup ပီးသုံးလိုရပါတယ်။ 10 Devices ထိသုံးလို့ရပေမဲ့ တချိန်ထဲတူတူသုံးတာကတော့ 5 Devices ပဲသုံးလို့ရပါတယ်။ ဟိုလို ChatGPT Website မာသုံးရတဲ့အကောင့်လဲမဟုတ်ပါဘူး။ ကိုယ့် VS Code account ထဲမာ API ထည့်ပီးသုံးရတာမျိုးပါ။"
   ],
     stepButtons: [
     "ဆက်ရန်",
@@ -3923,7 +3897,7 @@ const popupTextByProduct = {
   button: "ဒါရှင်းပြပေးပါ။",
   doneText: "ဟုတ်ပီဟုတ်ပီ",
   steps: [
-    "iOS Device တေမာသုံးလို့မရပါဘူး။ Android Devices‌ တေမာပဲရပါမယ်။ Playstore က Apple Music App မာပဲသုံးလို့ရပါတယ်။ တကောင့်ထဲကိုလတိုင်းသက်တန်းတိုးသွားလို့ရပါတယ်။"
+    "iOS Device တေမာသုံးလို့မရပါဘူး။ Android Devices‌ တေမာပဲရပါမယ်။ Playstore က Apple Music App မာပဲသုံးလို့ရပါတယ်။ တကောင့်ထဲကိုလတိုင်းသက်တန်းတိုးသွားလို့ရပါတယ်။ iOS တေအတွက်ဆို Apple Gift Card ထဲမာဝယ်ပေးပါ။ Apple Gift Card=Itunes"
   ]
 },
   "YouTube Premium": {
@@ -7279,6 +7253,7 @@ Up to 5 devices` + generalDetailsBlock,
 
 Own Mail
 Education edition (limited features). 5 Months Warranty.
+Waiting time up to 24 Hours.
 
 OwnMail Private Business
 Full warranty
@@ -7498,10 +7473,12 @@ Please contact admin for usage details.` + generalDetailsBlock,
     ဒါကကိုယ့်မာ Website ရှိပီး Domain မရှိရင်သုံးဖို့အတွက်ပါ။ နှစ်တိုင်းသက်တန်းတိုးသွားလို့ရပါတယ်။` + generalDetailsBlock,
 
     "TikTok Official": `Login method
-     Coinက TikTok official boostတဲ့နေရာမာ Coin တေကိုသုံးရတာပါ။ Login ဝင်ပီးဝယ်ရတာပါ။ buttt email password ဘာမပေးစရာမလိုပါဘူး။
+     Boosting take up to 10 Hours to Complete.
+     Coin က TikTok official boost တဲ့နေရာမာ Coin တေကိုသုံးရတာပါ။ Login ဝင်ပီးဝယ်ရတာပါ။ Email & Password တေလိုရင်ပေးရမာမလို့ No Login Boost ယူတာကပိုကောင်းပါတယ်။ Boost တာကဘာယူယူတူတူပါပဲ။
      
      NoLoginBoost
-     ဒါကအကောင့်ဝင်မရတာတေ။မဝင်စေချင်တာတေအတွက်Video Linkပေးရုံနဲ့ Boost ပေးတာပါ။`
+     Boosting take up to 10 Hours to Complete.
+     ဒါကအကောင့်ဝင်မရတာတေ။မဝင်စေချင်တာတေအတွက် Video Link ပေးရုံနဲ့ Boost ပေးတာပါ။`
      + generalDetailsBlock,
 
     "TikTok Non Official": `Views (NoDrop)
@@ -7522,34 +7499,10 @@ More information on DM. Price may vary based on complexity.
 Normal Plan
 ဒါက Any kinds of Website ကိုလိုချင်တဲ့ functionတေfully functionalဖြစ်တဲ့ထိလုပ်ပေးမာပါ။ Custom Design packageဖြစ်လို့ Inspired Design တေစိတ်ကြိုက်ဖြစ်တဲ့ထိလုပ်‌ပေးမာပါ။ Website Codeတေက‌တော့အပိုင်မရပါဘူး။` + generalDetailsBlock,
     "LightRoom": `Share
-One device only
+One device only.
+4 Months Warranty.
 Sharing account will mix projects with others user.
-
-App&Web Private
-ဒါတေအကုန်လုံးပါမာပါ။သုံးလို့ရတဲ့ထဲမာ။
-Include Adobe Creative Cloud Pro
-With All Supported other apps like
-Photoshop — Photo Editing
-Lightroom / Lightroom Classic — Photo Editing
-Illustrator — Vector Design
-InDesign — Page Layout
-Premiere Pro — Video Editing
-After Effects — Motion Graphics
-Audition — Audio Editing
-Adobe Animate — Animation
-Character Animator — Animation
-Media Encoder — Media Encoding
-Adobe Fresco — Digital Drawing
-Adobe Express — Quick Design
-Adobe Capture — Asset Capture
-Dreamweaver — Web Development
-Adobe XD — UI/UX Design
-Acrobat Pro — PDF & Documents
-Adobe Firefly — Generative AI
-Adobe Fonts — Fonts
-Creative Cloud Libraries — Asset Management
-Adobe Portfolio — Portfolio Websites
-Behance — Creative Community` + generalDetailsBlock,
+` + generalDetailsBlock,
     "Photoshop": `Web Private
 warranty back free only.
 
@@ -7666,10 +7619,14 @@ Domain type nonrenewable
 
     // --- TikTok Official: NoLoginBoost checkout note ---
     if (productName === "TikTok Official" && item.section === "NoLoginBoost") {
-    return `<div class="burmese-font">ဒါကအကောင့်ဝင်မရတာတေ။မဝင်စေချင်တာတေအတွက်Video Linkပေးရုံနဲ့ Boost ပေးတာပါ။</div>`;
+    return `<div class="burmese-font">
+    Boosting take up to 10 Hours to Complete.
+    ဒါကအကောင့်ဝင်မရတာတေ။မဝင်စေချင်တာတေအတွက် Video Link ပေးရုံနဲ့ Boost ပေးတာပါ။</div>`;
     }
     if (productName === "TikTok Official" && item.section === "Login method") {
-    return `<div class="burmese-font">Coinက TikTok official boostတဲ့နေရာမာ Coin တေကိုသုံးရတာပါ။ Login ဝင်ပီးဝယ်ရတာပါ။ buttt email password ဘာမပေးစရာမလိုပါဘူး။</div>`;
+    return `<div class="burmese-font">
+    Boosting take up to 10 Hours to Complete.
+    Coinက TikTok official boostတဲ့နေရာမာ Coin တေကိုသုံးရတာပါ။ Login ဝင်ပီးဝယ်ရတာပါ။ Email & Password တေလိုရင်ပေးရမာမလို့ No Login Boost ယူတာကပိုကောင်းပါတယ်။ Boost တာကဘာယူယူတူတူပါပဲ။</div>`;
     }
     if (productName === "AlightMotion") {
     if (item.section === "Share") {
@@ -7793,7 +7750,8 @@ Domain type nonrenewable
     }
     if (productName === "Canva") {
     if (item.section === "Own Mail") {
-    return `Education edition (limited features). 5 Months Warranty.`;
+    return `Education edition (limited features). 5 Months Warranty.
+    Waiting time up to 24 Hours.`;
     }
     }
      if (productName === "Microsoft 365") {

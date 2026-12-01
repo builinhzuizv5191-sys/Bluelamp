@@ -1229,25 +1229,22 @@
     "Google Drive": {
       "OwnMail invite": [{
         "duration": "3 Months (+ Gemini Pro)",
-        "price": "10,000 Kyats"
-      },{
-        "duration": "6 Months (+ Gemini Pro)",
         "price": "20,000 Kyats"
       },{
+        "duration": "6 Months (+ Gemini Pro)",
+        "price": "40,000 Kyats"
+      },{
       "duration": "9 Months (+ Gemini Pro)",
-        "price": "30,000 Kyats"
+        "price": "60,000 Kyats"
       },{
       "duration": "12 Months (+ Gemini Pro)",
-        "price": "39,500 Kyats"
+        "price": "79,000 Kyats"
       },{
       "duration": "15 Months (+ Gemini Pro)",
-        "price": "49,000 Kyats"
+        "price": "98,000 Kyats"
       },{
       "duration": "18 Months (+ Gemini Pro)",
-        "price": "58,500 Kyats"
-      },{
-      "duration": "2 Years (+ Gemini Pro)",
-        "price": "75,000 Kyats"
+        "price": "117,00 Kyats"
       }],
       "Share": [],
       "Private": [{
@@ -1268,25 +1265,22 @@
     "Google One": {
       "OwnMail invite": [{
         "duration": "3 Months (+ Gemini Pro)",
-        "price": "10,000 Kyats"
-      },{
-        "duration": "6 Months (+ Gemini Pro)",
         "price": "20,000 Kyats"
       },{
+        "duration": "6 Months (+ Gemini Pro)",
+        "price": "40,000 Kyats"
+      },{
       "duration": "9 Months (+ Gemini Pro)",
-        "price": "30,000 Kyats"
+        "price": "60,000 Kyats"
       },{
       "duration": "12 Months (+ Gemini Pro)",
-        "price": "39,500 Kyats"
+        "price": "79,000 Kyats"
             },{
       "duration": "15 Months (+ Gemini Pro)",
-        "price": "49,000 Kyats"
+        "price": "98,000 Kyats"
       },{
       "duration": "18 Months (+ Gemini Pro)",
-        "price": "58,500 Kyats"
-      },{
-      "duration": "2 Years (+ Gemini Pro)",
-        "price": "75,000 Kyats"
+        "price": "117,00 Kyats"
       }],
       "Private Head": [{
         "duration": "3 Months (+ Gemini Pro)",
@@ -1316,25 +1310,22 @@
     "Gemini Pro": {
       "OwnMail Invite": [{
         "duration": "3 Months",
-        "price": "10,000 Kyats"
-      }, {
-        "duration": "6 Months",
         "price": "20,000 Kyats"
       }, {
+        "duration": "6 Months",
+        "price": "40,000 Kyats"
+      }, {
         "duration": "9 Months",
-        "price": "30,000 Kyats"
+        "price": "60,000 Kyats"
       }, {
         "duration": "12 Months",
-        "price": "39,500 Kyats"
+        "price": "79,000 Kyats"
       }, {
         "duration": "15 Months",
-        "price": "49,000 Kyats"
+        "price": "98,000 Kyats"
       }, {
         "duration": "18 Months",
-        "price": "58,500 Kyats"
-      }, {
-        "duration": "2 Years",
-        "price": "75,000 Kyats"
+        "price": "117,000 Kyats"
       }],
       "Head(Can Invite 5 Email)": [{
         "duration": "3 Months (+5 TB Storage)",
@@ -1360,25 +1351,22 @@
   "Flow AI": {
   "OwnMail Invite": [{
     "duration": "3 Months",
-    "price": "10,000 Kyats"
-    }, {
-    "duration": "6 Months",
     "price": "20,000 Kyats"
     }, {
+    "duration": "6 Months",
+    "price": "40,000 Kyats"
+    }, {
     "duration": "9 Months",
-    "price": "30,000 Kyats"
+    "price": "60,000 Kyats"
     }, {
     "duration": "12 Months",
-    "price": "39,500 Kyats"
+    "price": "79,000 Kyats"
   }, {
         "duration": "15 Months",
-        "price": "49,000 Kyats"
+        "price": "98,000 Kyats"
       }, {
         "duration": "18 Months",
-        "price": "58,500 Kyats"
-      }, {
-        "duration": "2 Years",
-        "price": "75,000 Kyats"
+        "price": "117,000 Kyats"
   }],
       "Private Head": [{
         "duration": "4 Months",
@@ -1387,25 +1375,22 @@
 },"NotebookLM": {
   "OwnMail Invite": [{
     "duration": "3 Months",
-    "price": "10,000 Kyats"
+    "price": "20,000 Kyats"
   }, {
     "duration": "6 Months",
-    "price": "20,000 Kyats"
+    "price": "40,000 Kyats"
     }, {
     "duration": "9 Months",
-    "price": "30,000 Kyats"
+    "price": "60,000 Kyats"
     }, {
     "duration": "12 Months",
-    "price": "39,500 Kyats"
+    "price": "79,000 Kyats"
     }, {
         "duration": "15 Months",
-        "price": "49,000 Kyats"
+        "price": "98,000 Kyats"
       }, {
         "duration": "18 Months",
-        "price": "58,500 Kyats"
-      }, {
-        "duration": "2 Years",
-        "price": "75,000 Kyats"
+        "price": "117,000 Kyats"
   }]
 },
     "Claude": {

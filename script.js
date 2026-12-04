@@ -1134,13 +1134,13 @@
    "Netflix": {
      "SemiPrivate Premium": [{
        "duration": "(1 Profile 1 Month)",
-       "price": "15,000 Kyats"
+       "price": "16,500 Kyats"
      }, {
        "duration": "(1 Profile 2 Months)",
-       "price": "29,000 Kyats"
+       "price": "32,000 Kyats"
      }, {
        "duration": "(1 Profile 3 Months)",
-       "price": "42,900 Kyats"
+       "price": "47,400 Kyats"
      }]
    },
     "Disney+": {
@@ -1189,13 +1189,13 @@
     "Spotify": {
       "Private Student Subscription": [{
         "duration": "1 Months",
-        "price": "18,000 Kyats"
+        "price": "19,500 Kyats"
       }, {
         "duration": "2 Months",
-        "price": "34,000 Kyats"
+        "price": "36,000 Kyats"
       }, {
         "duration": "3 Months",
-        "price": "51,000 Kyats"
+        "price": "57,000 Kyats"
       }],
       "Private Family Subscription": [{
         "duration": "1 Month",
@@ -1229,22 +1229,22 @@
     "Google Drive": {
       "OwnMail invite": [{
         "duration": "3 Months (+ Gemini Pro)",
-        "price": "20,000 Kyats"
+        "price": "10,000 Kyats"
       },{
         "duration": "6 Months (+ Gemini Pro)",
-        "price": "40,000 Kyats"
+        "price": "Out Of Stock"
       },{
       "duration": "9 Months (+ Gemini Pro)",
-        "price": "60,000 Kyats"
+        "price": "Out Of Stock"
       },{
       "duration": "12 Months (+ Gemini Pro)",
-        "price": "79,000 Kyats"
+        "price": "Out Of Stock"
       },{
       "duration": "15 Months (+ Gemini Pro)",
-        "price": "98,000 Kyats"
+        "price": "Out Of Stock"
       },{
       "duration": "18 Months (+ Gemini Pro)",
-        "price": "117,00 Kyats"
+        "price": "Out Of Stock"
       }],
       "Share": [],
       "Private": [{
@@ -1265,22 +1265,22 @@
     "Google One": {
       "OwnMail invite": [{
         "duration": "3 Months (+ Gemini Pro)",
-        "price": "20,000 Kyats"
+        "price": "10,000 Kyats"
       },{
         "duration": "6 Months (+ Gemini Pro)",
-        "price": "40,000 Kyats"
+        "price": "Out Of Stock"
       },{
       "duration": "9 Months (+ Gemini Pro)",
-        "price": "60,000 Kyats"
+        "price": "Out Of Stock"
       },{
       "duration": "12 Months (+ Gemini Pro)",
-        "price": "79,000 Kyats"
+        "price": "Out Of Stock"
             },{
       "duration": "15 Months (+ Gemini Pro)",
-        "price": "98,000 Kyats"
+        "price": "Out Of Stock"
       },{
       "duration": "18 Months (+ Gemini Pro)",
-        "price": "117,00 Kyats"
+        "price": "Out Of Stock"
       }],
       "Private Head": [{
         "duration": "3 Months (+ Gemini Pro)",
@@ -1310,22 +1310,22 @@
     "Gemini Pro": {
       "OwnMail Invite": [{
         "duration": "3 Months",
-        "price": "20,000 Kyats"
+        "price": "10,000 Kyats"
       }, {
         "duration": "6 Months",
-        "price": "40,000 Kyats"
+        "price": "Out Of Stock"
       }, {
         "duration": "9 Months",
-        "price": "60,000 Kyats"
+        "price": "Out Of Stock"
       }, {
         "duration": "12 Months",
-        "price": "79,000 Kyats"
+        "price": "Out Of Stock"
       }, {
         "duration": "15 Months",
-        "price": "98,000 Kyats"
+        "price": "Out Of Stock"
       }, {
         "duration": "18 Months",
-        "price": "117,000 Kyats"
+        "price": "Out Of Stock"
       }],
       "Head(Can Invite 5 Email)": [{
         "duration": "3 Months (+5 TB Storage)",
@@ -1351,22 +1351,22 @@
   "Flow AI": {
   "OwnMail Invite": [{
     "duration": "3 Months",
-    "price": "20,000 Kyats"
+    "price": "10,000 Kyats"
     }, {
     "duration": "6 Months",
-    "price": "40,000 Kyats"
+    "price": "Out Of Stock"
     }, {
     "duration": "9 Months",
-    "price": "60,000 Kyats"
+    "price": "Out Of Stock"
     }, {
     "duration": "12 Months",
-    "price": "79,000 Kyats"
+    "price": "Out Of Stock"
   }, {
         "duration": "15 Months",
-        "price": "98,000 Kyats"
+        "price": "Out Of Stock"
       }, {
         "duration": "18 Months",
-        "price": "117,000 Kyats"
+        "price": "Out Of Stock"
   }],
       "Private Head": [{
         "duration": "4 Months",
@@ -1375,22 +1375,22 @@
 },"NotebookLM": {
   "OwnMail Invite": [{
     "duration": "3 Months",
-    "price": "20,000 Kyats"
+    "price": "10,000 Kyats"
   }, {
     "duration": "6 Months",
-    "price": "40,000 Kyats"
+    "price": "Out Of Stock"
     }, {
     "duration": "9 Months",
-    "price": "60,000 Kyats"
+    "price": "Out Of Stock"
     }, {
     "duration": "12 Months",
-    "price": "79,000 Kyats"
+    "price": "Out Of Stock"
     }, {
         "duration": "15 Months",
-        "price": "98,000 Kyats"
+        "price": "Out Of Stock"
       }, {
         "duration": "18 Months",
-        "price": "117,000 Kyats"
+        "price": "Out Of Stock"
   }]
 },
     "Claude": {
@@ -1729,11 +1729,11 @@
     "TikTok Official": {
       "Login method": [{
         "duration": "100 Coin",
-        "price": "5,500 Kyats"
+        "price": "5,800 Kyats"
       }],
     "NoLoginBoost": [{
       "duration": "100 Coin",
-      "price": "5,500 Kyats"
+      "price": "5,800 Kyats"
       }]
     },
     "TikTok Non Official": {
@@ -4000,7 +4000,7 @@ const popupTextByProduct = {
   button: "ဒါရှင်းပြပေးပါ။",
   doneText: "ဟုတ်ပီဟုတ်ပီ",
   steps: [
-    "Duolingo ရဲ့ Super Subscription ပါ။ ဝယ်သူရဲ့အကောင့်ကို Login ဝင်ပီးဝယ်ပေးတာပါ။ 3~5 Minutes လောက်ပဲကြာပါတယ်။ Full warranty."
+    "Duolingo ရဲ့ Super Subscription ပါ။ ဝယ်သူရဲ့အကောင့်ကို Login ဝင်ပီးဝယ်ပေးတာပါ။ 3~5 Minutes လောက်ပဲကြာပါတယ်။ Warranty Included."
   ]
 },
   "Google Drive": {
@@ -6504,9 +6504,9 @@ if (productName === "Netflix") {
   const FHD_SECTION = "SemiPrivate Standard";
 
 function getNetflixUhdCustomPrice(months) {
-  if (months === 1) return 15000;
-  if (months === 2) return months * 14500;
-  if (months === 3) return months * 14300;
+  if (months === 1) return 16500;
+  if (months === 2) return months * 16000;
+  if (months === 3) return months * 15800;
   if (months >= 4) return months * 14000;
   return 0;
 }
@@ -7329,8 +7329,8 @@ Recommend for iOS device
 Full warranty.` + generalDetailsBlock,
     "Tidal Music": `Private
 Full warranty.` + generalDetailsBlock,
-    "Google One": `Private (own mail)\nIncludes GeminiVeo3 AI + premium features\nFull warranty` + generalDetailsBlock,
-    "Google Drive": `Private (own mail)\nFull warranty` + generalDetailsBlock,
+    "Google One": `Private (own mail)\nIncludes GeminiVeo3 AI + premium features\n10K Plan = no warranty.` + generalDetailsBlock,
+    "Google Drive": `Private (own mail)\n10K Plan = no warranty.` + generalDetailsBlock,
     "TeraBox": `Sharing (2TB)
 Shared account. One device only.
 Full warranty for plan duration.` + generalDetailsBlock,
@@ -7365,17 +7365,17 @@ ${chatGptWarrantyNote}
 Business Plus Own(Full Warranty)
 Full Warranty for full duration. Deactivateဖြစ်လဲတစ်လပြည့်တဲ့ထိလဲပေးမာပါ။` + generalDetailsBlock,
     "Gemini Pro": `OwnMail Invite
-ဒါကကိုယ့်ရဲ့ Google Account ကို Pro Subscription ထည့်ပေးတာပါ။ Password က MM Region ဆိုရင်ပေးစရာမလိုပါဘူး။ မဟုတ်လို့ Join မရတာမျိုးဖြစ်ခဲ့ရင်တော့အကောင့်ထဲဝင်လုပ်ပေးရမာမလို့ Password ပေးရပါတယ်။ 5 Minutes လောက်ပဲကြာတာပါ။ Full Warranty.
+ဒါကကိုယ့်ရဲ့ Google Account ကို Pro Subscription ထည့်ပေးတာပါ။ Password က MM Region ဆိုရင်ပေးစရာမလိုပါဘူး။ မဟုတ်လို့ Join မရတာမျိုးဖြစ်ခဲ့ရင်တော့အကောင့်ထဲဝင်လုပ်ပေးရမာမလို့ Password ပေးရပါတယ်။ 5 Minutes လောက်ပဲကြာတာပါ။ 10K Plan = no warranty.
 
 Head(Can Invite 5 Email)
 Includes 5,000GB Google storage• Unlimited devices
 ဒါမဲ့ဝယ်ရင်စစချင်းသိထားရမာတေရှိပါတယ်။ Admin ပြောပြပါလိမ့်မယ်။
 3 Months (Full Warranty) — 3 Months လုံး Full Warranty ပေးပါတယ်။` + generalDetailsBlock,
     "Flow AI": `OwnMail Invite
-Flow Ai ဆိုတာက Google One Pro တို့ Gemini Pro ဝယ်ရင်အလိုလိုပါပါတယ်။ Same Plan လို့ပြောတာပါ။ Invite Plan မို့လို့ Ai Credit တစ်လ 1,000 ကိုတော့ Share Use ရမာပါ။ အသေးစိတ်ကို Plan Explain ထဲမာထည့်ပေးထားပါတယ်။` + generalDetailsBlock,
+Flow Ai ဆိုတာက Google One Pro တို့ Gemini Pro ဝယ်ရင်အလိုလိုပါပါတယ်။ Same Plan လို့ပြောတာပါ။ Invite Plan မို့လို့ Ai Credit တစ်လ 1,000 ကိုတော့ Share Use ရမာပါ။ အသေးစိတ်ကို Plan Explain ထဲမာထည့်ပေးထားပါတယ်။ 10K Plan = no warranty.` + generalDetailsBlock,
 
 "NotebookLM": `OwnMail Invite
-NotebookLM ဆိုတာက Google One Pro တို့ Gemini Pro ဝယ်ရင်အလိုလိုပါပါတယ်။ Same Plan လို့ပြောတာပါ။ အဲ့တာကြောင့်ကိုယ်က Gemini Pro or Google One Pro ဝယ်ထားတာရှိရင်ထက်ဝယ်စရာမလိုပါဘူး။` + generalDetailsBlock,
+NotebookLM ဆိုတာက Google One Pro တို့ Gemini Pro ဝယ်ရင်အလိုလိုပါပါတယ်။ Same Plan လို့ပြောတာပါ။ အဲ့တာကြောင့်ကိုယ်က Gemini Pro or Google One Pro ဝယ်ထားတာရှိရင်ထက်ဝယ်စရာမလိုပါဘူး။ 10K Plan = no warranty.` + generalDetailsBlock,
     "Claude Opus": `Private API Key\nFull warranty` + generalDetailsBlock,
     "Zoom": `Full warranty.\nAll pro features unlock.\nCan use 2-5 devices.` + generalDetailsBlock,
     "YouTube Premium": `Private (Individual Plan)
@@ -7958,7 +7958,7 @@ if (productName === "Express Vpn" && item.section === "Share" && /^phone/i.test(
 
     if (productName === 'Gemini Pro') {
         const standardNote = `Includes 5,000GB Google storage• Unlimited devices\nဒါမဲ့ဝယ်ရင်စစချင်းသိထားရမာတေရှိပါတယ်။ Admin ပြောပြပါလိမ့်မယ်။`;
-        if (item.section.includes('OwnMail')) return `ဒါကကိုယ့်ရဲ့ Google Account ကို Pro Subscription ထည့်ပေးတာပါ။ Password က MM Region ဆိုရင်ပေးစရာမလိုပါဘူး။ မဟုတ်လို့ Join မရတာမျိုးဖြစ်ခဲ့ရင်တော့အကောင့်ထဲဝင်လုပ်ပေးရမာမလို့ Password ပေးရပါတယ်။ 5 Minutes လောက်ပဲကြာတာပါ။ Full Warranty.`;
+        if (item.section.includes('OwnMail')) return `ဒါကကိုယ့်ရဲ့ Google Account ကို Pro Subscription ထည့်ပေးတာပါ။ Password က MM Region ဆိုရင်ပေးစရာမလိုပါဘူး။ မဟုတ်လို့ Join မရတာမျိုးဖြစ်ခဲ့ရင်တော့အကောင့်ထဲဝင်လုပ်ပေးရမာမလို့ Password ပေးရပါတယ်။ 5 Minutes လောက်ပဲကြာတာပါ။ 10K Plan = no warranty.`;
         if (item.duration.includes('Full Warranty')) return `${standardNote}\n3 Months (Full Warranty) — 3 Months လုံး Full Warranty ပေးပါတယ်။`;
         return standardNote;
     }

@@ -1227,31 +1227,23 @@
       }]
     },
     "Google Drive": {
-      "OwnMail invite": [{
+      "OwnMail Invite Pro": [{
         "duration": "3 Months (+ Gemini Pro)",
-        "price": "10,000 Kyats"
-      },{
-        "duration": "6 Months (+ Gemini Pro)",
-        "price": "Out Of Stock"
-      },{
-      "duration": "9 Months (+ Gemini Pro)",
-        "price": "Out Of Stock"
-      },{
-      "duration": "12 Months (+ Gemini Pro)",
-        "price": "Out Of Stock"
-      },{
-      "duration": "15 Months (+ Gemini Pro)",
-        "price": "Out Of Stock"
-      },{
-      "duration": "18 Months (+ Gemini Pro)",
         "price": "Out Of Stock"
       }],
-      "Share": [],
-      "Private": [{
-        "duration": "Lifetime",
+      "OwnMail Invite Plus": [{
+        "duration": "3 Months (+ Gemini Plus)",
+        "price": "15,000 Kyats"
+      },{
+        "duration": "6 Months (+ Gemini Plus)",
+        "price": "30,000 Kyats"
+      }],
+      "Private Head": [{
+        "duration": "3 Months (+ Gemini Pro)",
         "price": "Out Of Stock"
       }]
     },
+
     "iCloud": {
       "Share": [{
         "duration": "Gift Card — 1 Month (50GB)",
@@ -1263,24 +1255,16 @@
       "Private": []
     },
     "Google One": {
-      "OwnMail invite": [{
+      "OwnMail Invite Pro": [{
         "duration": "3 Months (+ Gemini Pro)",
-        "price": "10,000 Kyats"
+        "price": "Out Of Stock"
+      }],
+      "OwnMail Invite Plus": [{
+        "duration": "3 Months (+ Gemini Plus)",
+        "price": "15,000 Kyats"
       },{
-        "duration": "6 Months (+ Gemini Pro)",
-        "price": "Out Of Stock"
-      },{
-      "duration": "9 Months (+ Gemini Pro)",
-        "price": "Out Of Stock"
-      },{
-      "duration": "12 Months (+ Gemini Pro)",
-        "price": "Out Of Stock"
-            },{
-      "duration": "15 Months (+ Gemini Pro)",
-        "price": "Out Of Stock"
-      },{
-      "duration": "18 Months (+ Gemini Pro)",
-        "price": "Out Of Stock"
+        "duration": "6 Months (+ Gemini Plus)",
+        "price": "30,000 Kyats"
       }],
       "Private Head": [{
         "duration": "3 Months (+ Gemini Pro)",
@@ -1308,24 +1292,16 @@
       }]
     },
     "Gemini Pro": {
-      "OwnMail Invite": [{
+      "OwnMail Invite Pro": [{
         "duration": "3 Months",
-        "price": "10,000 Kyats"
-      }, {
+        "price": "Out Of Stock"
+      }],
+      "OwnMail Invite Plus": [{
+        "duration": "3 Months",
+        "price": "15,000 Kyats"
+      },{
         "duration": "6 Months",
-        "price": "Out Of Stock"
-      }, {
-        "duration": "9 Months",
-        "price": "Out Of Stock"
-      }, {
-        "duration": "12 Months",
-        "price": "Out Of Stock"
-      }, {
-        "duration": "15 Months",
-        "price": "Out Of Stock"
-      }, {
-        "duration": "18 Months",
-        "price": "Out Of Stock"
+        "price": "30,000 Kyats"
       }],
       "Head(Can Invite 5 Email)": [{
         "duration": "3 Months (+5 TB Storage)",
@@ -1349,49 +1325,33 @@
       }]
     },
   "Flow AI": {
-  "OwnMail Invite": [{
-    "duration": "3 Months",
-    "price": "10,000 Kyats"
-    }, {
-    "duration": "6 Months",
-    "price": "Out Of Stock"
-    }, {
-    "duration": "9 Months",
-    "price": "Out Of Stock"
-    }, {
-    "duration": "12 Months",
-    "price": "Out Of Stock"
-  }, {
-        "duration": "15 Months",
+      "OwnMail Invite Pro": [{
+        "duration": "3 Months",
         "price": "Out Of Stock"
-      }, {
-        "duration": "18 Months",
-        "price": "Out Of Stock"
-  }],
+      }],
+      "OwnMail Invite Plus": [{
+        "duration": "3 Months",
+        "price": "15,000 Kyats"
+      },{
+        "duration": "6 Months",
+        "price": "30,000 Kyats"
+      }],
       "Private Head": [{
         "duration": "4 Months",
        "price": "Out Of Stock"
       }]
 },"NotebookLM": {
-  "OwnMail Invite": [{
-    "duration": "3 Months",
-    "price": "10,000 Kyats"
-  }, {
-    "duration": "6 Months",
-    "price": "Out Of Stock"
-    }, {
-    "duration": "9 Months",
-    "price": "Out Of Stock"
-    }, {
-    "duration": "12 Months",
-    "price": "Out Of Stock"
-    }, {
-        "duration": "15 Months",
+      "OwnMail Invite Pro": [{
+        "duration": "3 Months",
         "price": "Out Of Stock"
-      }, {
-        "duration": "18 Months",
-        "price": "Out Of Stock"
-  }]
+      }],
+      "OwnMail Invite Plus": [{
+        "duration": "3 Months",
+        "price": "15,000 Kyats"
+      },{
+        "duration": "6 Months",
+        "price": "30,000 Kyats"
+      }]
 },
     "Claude": {
       "Global API 30Days": [{
@@ -4602,9 +4562,19 @@ if (regionalProducts[productName]) {
           } else if (sectionName === 'App&Web Private') {
              title += ' <span style="background:#ffeb3b; color:#000; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 5px #ffeb3b;">Powered by CreativeCloud</span>';
           }
-        } else if (productName === 'Flow AI' || productName === 'NotebookLM') {
-         if (sectionName === 'Invite OwnMail' || sectionName === 'OwnMail Invite' || sectionName === 'Private Head') {
-            title += ' <span style="background:#ffeb3b; color:#000; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 5px #ffeb3b;">Powered By GoogleOneGemini</span>';
+          } else if (productName === 'Flow AI') {
+         if (sectionName === 'OwnMail Invite Pro') {
+            title = 'OwnMail Invite <span style="background:#000000; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #00eaff;">Pro Subscription</span>';
+           } else if (sectionName === 'OwnMail Invite Plus') {
+            title = 'OwnMail Invite <span style="background:#d4d4d8; color:#18181b; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #d4d4d8;">Plus Subscription</span>';
+          } else if (sectionName === 'Private Head') {
+            title = 'Private Head <span style="background:#000000; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #00eaff;">Pro Subscription</span>';
+          }
+          } else if (productName === 'NotebookLM') {
+         if (sectionName === 'OwnMail Invite Pro') {
+            title = 'OwnMail Invite <span style="background:#000000; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #00eaff;">Pro Subscription</span>';
+           } else if (sectionName === 'OwnMail Invite Plus') {
+            title = 'OwnMail Invite <span style="background:#2e1065; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #c084fc;">Plus Subscription</span>';
           }
         } else if (productName === 'AlightMotion') {
          if (sectionName === 'Private (Own Mail)') {
@@ -4667,8 +4637,12 @@ if (regionalProducts[productName]) {
             title += ' <span style="background:#000000; color:#00ff9c; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #00ff9c;">Go Subscription</span>';
           }
           } else if (productName === 'Gemini Pro') {
-         if (sectionName === 'Head(Can Invite 5 Email)' || sectionName === 'OwnMail Invite') {
-            title += ' <span style="background:#67e8f9; color:#083344; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #67e8f9;">Pro Subscription</span>';
+         if (sectionName === 'OwnMail Invite Pro') {
+            title = 'OwnMail Invite <span style="background:#67e8f9; color:#083344; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #67e8f9;">Pro Subscription</span>';
+           } else if (sectionName === 'OwnMail Invite Plus') {
+            title = 'OwnMail Invite <span style="background:#c084fc; color:#2e1065; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #c084fc;">Plus Subscription</span>';
+          } else if (sectionName === 'Head(Can Invite 5 Email)') {
+            title = 'Head(Can Invite 5 Email) <span style="background:#67e8f9; color:#083344; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #67e8f9;">Pro Subscription</span>';
           }
           } else if (productName === 'Claude') {
          if (sectionName === 'Global API 30Days') {
@@ -4866,13 +4840,13 @@ if (regionalProducts[productName]) {
          if (sectionName === 'Share') {
             title += ' <span style="background:#dc2626; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #dc2626;">Pro Subscription</span>';
           }
-          } else if (productName === 'Google Drive') {
-         if (sectionName === 'OwnMail invite') {
-            title += ' <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">5,000 GB</span>';
-          }
-          } else if (productName === 'Google Drive') {
-         if (sectionName === 'Private') {
-            title += ' <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">1,000 GB</span>';
+            } else if (productName === 'Google Drive') {
+         if (sectionName === 'OwnMail Invite Pro') {
+            title = 'OwnMail Invite <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">5,000 GB</span>';
+           } else if (sectionName === 'OwnMail Invite Plus') {
+            title = 'OwnMail Invite <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">400 GB</span>';
+          } else if (sectionName === 'Private Head') {
+            title = 'Private Head <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">5,000 GB</span>';
           }
           } else if (productName === 'Duolingo Super') {
          if (sectionName === 'Family Head' || sectionName === 'Individual Private') {
@@ -4887,12 +4861,13 @@ if (regionalProducts[productName]) {
          if (sectionName === 'Family Private') {
             title += ' <span style="background:#000000; color:#00ff9c; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #00ff9c;">Family Subscription</span>';
           }
-          } else if (productName === 'Google One') {
-         if (sectionName === 'Private Head') {
-            title += ' <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">5,000 GB</span>';
-          }
-         if (sectionName === 'OwnMail invite') {
-            title += ' <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">5,000 GB</span>';
+              } else if (productName === 'Google One') {
+         if (sectionName === 'OwnMail Invite Pro') {
+            title = 'OwnMail Invite <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">5,000 GB</span>';
+           } else if (sectionName === 'OwnMail Invite Plus') {
+            title = 'OwnMail Invite <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">400 GB</span>';
+          } else if (sectionName === 'Private Head') {
+            title = 'Private Head <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">5,000 GB</span>';
           }
         } else if (productName === 'Gemini Pro') {
           if (sectionName.includes('OwnMail')) {
@@ -7329,8 +7304,8 @@ Recommend for iOS device
 Full warranty.` + generalDetailsBlock,
     "Tidal Music": `Private
 Full warranty.` + generalDetailsBlock,
-    "Google One": `Private (own mail)\nIncludes GeminiVeo3 AI + premium features\n10K Plan = no warranty.` + generalDetailsBlock,
-    "Google Drive": `Private (own mail)\n10K Plan = no warranty.` + generalDetailsBlock,
+    "Google One": `Private (own mail)\nIncludes GeminiVeo3 AI + premium features\nFull warranty.` + generalDetailsBlock,
+    "Google Drive": `Private (own mail)\nFull warranty.` + generalDetailsBlock,
     "TeraBox": `Sharing (2TB)
 Shared account. One device only.
 Full warranty for plan duration.` + generalDetailsBlock,
@@ -7364,18 +7339,27 @@ ${chatGptWarrantyNote}
 
 Business Plus Own(Full Warranty)
 Full Warranty for full duration. Deactivateဖြစ်လဲတစ်လပြည့်တဲ့ထိလဲပေးမာပါ။` + generalDetailsBlock,
-    "Gemini Pro": `OwnMail Invite
-ဒါကကိုယ့်ရဲ့ Google Account ကို Pro Subscription ထည့်ပေးတာပါ။ Password က MM Region ဆိုရင်ပေးစရာမလိုပါဘူး။ မဟုတ်လို့ Join မရတာမျိုးဖြစ်ခဲ့ရင်တော့အကောင့်ထဲဝင်လုပ်ပေးရမာမလို့ Password ပေးရပါတယ်။ 5 Minutes လောက်ပဲကြာတာပါ။ 10K Plan = no warranty.
+    "Gemini Pro": `OwnMail Invite Pro
+ဒါကကိုယ့်ရဲ့ Google Account ကို Pro Subscription ထည့်ပေးတာပါ။ Password က MM Region ဆိုရင်ပေးစရာမလိုပါဘူး။ မဟုတ်လို့ Join မရတာမျိုးဖြစ်ခဲ့ရင်တော့အကောင့်ထဲဝင်လုပ်ပေးရမာမလို့ Password ပေးရပါတယ်။ 5 Minutes လောက်ပဲကြာတာပါ။ Full warranty.
+
+OwnMail Invite Plus
+ဒါကကိုယ့်ရဲ့ Google Account ကို Plus Subscription ထည့်ပေးတာပါ။ Password က MM Region ဆိုရင်ပေးစရာမလိုပါဘူး။ မဟုတ်လို့ Join မရတာမျိုးဖြစ်ခဲ့ရင်တော့အကောင့်ထဲဝင်လုပ်ပေးရမာမလို့ Password ပေးရပါတယ်။ 5 Minutes လောက်ပဲကြာတာပါ။ Full warranty.
 
 Head(Can Invite 5 Email)
 Includes 5,000GB Google storage• Unlimited devices
 ဒါမဲ့ဝယ်ရင်စစချင်းသိထားရမာတေရှိပါတယ်။ Admin ပြောပြပါလိမ့်မယ်။
 3 Months (Full Warranty) — 3 Months လုံး Full Warranty ပေးပါတယ်။` + generalDetailsBlock,
-    "Flow AI": `OwnMail Invite
-Flow Ai ဆိုတာက Google One Pro တို့ Gemini Pro ဝယ်ရင်အလိုလိုပါပါတယ်။ Same Plan လို့ပြောတာပါ။ Invite Plan မို့လို့ Ai Credit တစ်လ 1,000 ကိုတော့ Share Use ရမာပါ။ အသေးစိတ်ကို Plan Explain ထဲမာထည့်ပေးထားပါတယ်။ 10K Plan = no warranty.` + generalDetailsBlock,
+    "Flow AI": `OwnMail Invite Pro
+Flow Ai ဆိုတာက Google One Pro တို့ Gemini Pro ဝယ်ရင်အလိုလိုပါပါတယ်။ Same Plan လို့ပြောတာပါ။ Invite Plan မို့လို့ Ai Credit တစ်လ 1,000 ကိုတော့ Share Use ရမာပါ။ အသေးစိတ်ကို Plan Explain ထဲမာထည့်ပေးထားပါတယ်။ Full warranty.
 
-"NotebookLM": `OwnMail Invite
-NotebookLM ဆိုတာက Google One Pro တို့ Gemini Pro ဝယ်ရင်အလိုလိုပါပါတယ်။ Same Plan လို့ပြောတာပါ။ အဲ့တာကြောင့်ကိုယ်က Gemini Pro or Google One Pro ဝယ်ထားတာရှိရင်ထက်ဝယ်စရာမလိုပါဘူး။ 10K Plan = no warranty.` + generalDetailsBlock,
+OwnMail Invite Plus
+Flow Ai ဆိုတာက Google One Plus တို့ Gemini Plus ဝယ်ရင်အလိုလိုပါပါတယ်။ Same Plan လို့ပြောတာပါ။ Invite Plan မို့လို့ Ai Credit တစ်လ 200 ကိုတော့ Share Use ရမာပါ။ အသေးစိတ်ကို Plan Explain ထဲမာထည့်ပေးထားပါတယ်။ Full warranty.` + generalDetailsBlock,
+
+"NotebookLM": `OwnMail Invite Pro
+NotebookLM ဆိုတာက Google One Pro တို့ Gemini Pro ဝယ်ရင်အလိုလိုပါပါတယ်။ Same Plan လို့ပြောတာပါ။ အဲ့တာကြောင့်ကိုယ်က Gemini Pro or Google One Pro ဝယ်ထားတာရှိရင်ထက်ဝယ်စရာမလိုပါဘူး။ Full warranty.
+
+OwnMail Invite Plus
+NotebookLM ဆိုတာက Google One Plus တို့ Gemini Plus ဝယ်ရင်အလိုလိုပါပါတယ်။ Same Plan လို့ပြောတာပါ။ အဲ့တာကြောင့်ကိုယ်က Gemini Plus or Google One Plus ဝယ်ထားတာရှိရင်ထက်ဝယ်စရာမလိုပါဘူး။ Full warranty.` + generalDetailsBlock,
     "Claude Opus": `Private API Key\nFull warranty` + generalDetailsBlock,
     "Zoom": `Full warranty.\nAll pro features unlock.\nCan use 2-5 devices.` + generalDetailsBlock,
     "YouTube Premium": `Private (Individual Plan)
@@ -7899,6 +7883,16 @@ Full Warranty.
 Official Plan မို့လို့ကုန်ရင်လဲသက်တန်းဆက်တိုးသွားလို့ရပါတယ်။`;
     }
     }
+         if (productName === "Gemini Pro") {
+    if (item.section === "OwnMail Invite Plus") {
+    return `ဒါကကိုယ့်ရဲ့ Google Account ကို Plus Subscription ထည့်ပေးတာပါ။ Password က MM Region ဆိုရင်ပေးစရာမလိုပါဘူး။ မဟုတ်လို့ Join မရတာမျိုးဖြစ်ခဲ့ရင်တော့အကောင့်ထဲဝင်လုပ်ပေးရမာမလို့ Password ပေးရပါတယ်။ 5 Minutes လောက်ပဲကြာတာပါ။ Full warranty.`;
+    }
+    }
+         if (productName === "Gemini Pro") {
+    if (item.section === "OwnMail Invite Pro") {
+    return `ဒါကကိုယ့်ရဲ့ Google Account ကို Pro Subscription ထည့်ပေးတာပါ။ Password က MM Region ဆိုရင်ပေးစရာမလိုပါဘူး။ မဟုတ်လို့ Join မရတာမျိုးဖြစ်ခဲ့ရင်တော့အကောင့်ထဲဝင်လုပ်ပေးရမာမလို့ Password ပေးရပါတယ်။ 5 Minutes လောက်ပဲကြာတာပါ။ Full warranty.`;
+    }
+    }
     
     
    // ================= YOUTUBE PREMIUM CHECKOUT NOTES =================
@@ -7956,12 +7950,7 @@ if (productName === "Express Vpn" && item.section === "Share" && /^phone/i.test(
   const forceNoteSectionName =
     isAdobeProduct ? "App&Web Private" : item.section;
 
-    if (productName === 'Gemini Pro') {
-        const standardNote = `Includes 5,000GB Google storage• Unlimited devices\nဒါမဲ့ဝယ်ရင်စစချင်းသိထားရမာတေရှိပါတယ်။ Admin ပြောပြပါလိမ့်မယ်။`;
-        if (item.section.includes('OwnMail')) return `ဒါကကိုယ့်ရဲ့ Google Account ကို Pro Subscription ထည့်ပေးတာပါ။ Password က MM Region ဆိုရင်ပေးစရာမလိုပါဘူး။ မဟုတ်လို့ Join မရတာမျိုးဖြစ်ခဲ့ရင်တော့အကောင့်ထဲဝင်လုပ်ပေးရမာမလို့ Password ပေးရပါတယ်။ 5 Minutes လောက်ပဲကြာတာပါ။ 10K Plan = no warranty.`;
-        if (item.duration.includes('Full Warranty')) return `${standardNote}\n3 Months (Full Warranty) — 3 Months လုံး Full Warranty ပေးပါတယ်။`;
-        return standardNote;
-    }
+
     if (productName === "TikTok Non Official" && item.section.toLowerCase().includes("livestream")) return null;
     const fullText = moreDetailsByProduct[forceNoteProductName];
         if (productName === "INSHOT") return `
@@ -7970,7 +7959,7 @@ if (productName === "Express Vpn" && item.section === "Share" && /^phone/i.test(
         Mod app မဟုတ်ပါဘူး။ Android only ပဲသူံးလို့ရပါတယ်။ Playstore က Official app မာပဲသုံးလို့ရမာပါ။`;
     if (!fullText) return null;
     const rawDetails = fullText.trim();
-    const sectionHeaders = /^(Share|Own Mail|OwnMail Private Business|Sever Boost|Private Pro|Private|Private Trial|Private Nitro|Private Basic|Private Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|OwnMail Invite|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
+    const sectionHeaders = /^(Share|Own Mail|OwnMail Private Business|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Pro|Private|Private Trial|Private Nitro|Private Basic|Private Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
     const lines = rawDetails.split('\n').map(l => l.trim()).filter(l => l.length > 0);
     let targetSection = String(forceNoteSectionName).replace(/\s*\(.*\)/, '');
     if (productName === 'HBO Max') targetSection = item.section;
@@ -8239,7 +8228,7 @@ dom.checkout.nextBtn.style.display = "inline-flex";
 function formatDetails(raw) {
 
 const headers =
-  /^(Share|Private|Private Student Subscription|Private Trial|Sever Boost|Private Nitro|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
+  /^(Share|Private|Private Student Subscription|Private Trial|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Nitro|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
 
 
   const mainDetails = String(raw)

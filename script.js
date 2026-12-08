@@ -1229,14 +1229,14 @@
     "Google Drive": {
       "OwnMail Invite Pro": [{
         "duration": "3 Months (+ Gemini Pro)",
-        "price": "Out Of Stock"
+        "price": "25,000 Kyats"
       }],
       "OwnMail Invite Plus": [{
         "duration": "3 Months (+ Gemini Plus)",
-        "price": "15,000 Kyats"
+        "price": "Out Of Stock"
       },{
         "duration": "6 Months (+ Gemini Plus)",
-        "price": "30,000 Kyats"
+        "price": "Out Of Stock"
       }],
       "Private Head": [{
         "duration": "3 Months (+ Gemini Pro)",
@@ -1257,14 +1257,14 @@
     "Google One": {
       "OwnMail Invite Pro": [{
         "duration": "3 Months (+ Gemini Pro)",
-        "price": "Out Of Stock"
+        "price": "25,000 Kyats"
       }],
       "OwnMail Invite Plus": [{
         "duration": "3 Months (+ Gemini Plus)",
-        "price": "15,000 Kyats"
+        "price": "Out Of Stock"
       },{
         "duration": "6 Months (+ Gemini Plus)",
-        "price": "30,000 Kyats"
+        "price": "Out Of Stock"
       }],
       "Private Head": [{
         "duration": "3 Months (+ Gemini Pro)",
@@ -1294,14 +1294,14 @@
     "Gemini Pro": {
       "OwnMail Invite Pro": [{
         "duration": "3 Months",
-        "price": "Out Of Stock"
+        "price": "25,000 Kyats"
       }],
       "OwnMail Invite Plus": [{
         "duration": "3 Months",
-        "price": "15,000 Kyats"
+        "price": "Out Of Stock"
       },{
         "duration": "6 Months",
-        "price": "30,000 Kyats"
+        "price": "Out Of Stock"
       }],
       "Head(Can Invite 5 Email)": [{
         "duration": "3 Months (+5 TB Storage)",
@@ -1327,14 +1327,14 @@
   "Flow AI": {
       "OwnMail Invite Pro": [{
         "duration": "3 Months",
-        "price": "Out Of Stock"
+        "price": "25,000 Kyats"
       }],
       "OwnMail Invite Plus": [{
         "duration": "3 Months",
-        "price": "15,000 Kyats"
+        "price": "Out Of Stock"
       },{
         "duration": "6 Months",
-        "price": "30,000 Kyats"
+        "price": "Out Of Stock"
       }],
       "Private Head": [{
         "duration": "4 Months",
@@ -1343,14 +1343,14 @@
 },"NotebookLM": {
       "OwnMail Invite Pro": [{
         "duration": "3 Months",
-        "price": "Out Of Stock"
+        "price": "25,000 Kyats"
       }],
       "OwnMail Invite Plus": [{
         "duration": "3 Months",
-        "price": "15,000 Kyats"
+        "price": "Out Of Stock"
       },{
         "duration": "6 Months",
-        "price": "30,000 Kyats"
+        "price": "Out Of Stock"
       }]
 },
     "Claude": {

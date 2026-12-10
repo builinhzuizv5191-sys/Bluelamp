@@ -955,13 +955,13 @@
     "CapCut": {
       "Share": [{
         "duration": "1 Month",
-        "price": "6,500 Kyats"
+        "price": "Out Of Stock"
       }],
       "Private": [{
         "duration": "1 Week",
         "price": "4,000 Kyats"
       }, {
-        "duration": "1 Month",
+        "duration": "30~35 Days",
         "price": "15,000 Kyats"
       }, {
         "duration": "12 Months",
@@ -1005,11 +1005,11 @@
       }],
       "Private VIP": [{
         "duration": "1 Month",
-        "price": "18,000 Kyats"
+        "price": "21,000 Kyats"
       }],
       "Private (Own Mail)": [{
         "duration": "1 Month",
-        "price": "20,000 Kyats"
+        "price": "22,000 Kyats"
       }]
     },
     "Meitu": {

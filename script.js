@@ -1403,13 +1403,13 @@
     },
     "Zoom": {
       "Private": [{
-        "duration": "14 Days",
-        "price": "4,000 Kyats"
+        "duration": "1 Week",
+        "price": "3,000 Kyats"
       }, {
-        "duration": "1 Month",
-        "price": "8,599 Kyats"
+        "duration": "2 Weeks",
+        "price": "6,000 Kyats"
       }, {
-        "duration": "38~42 Days",
+        "duration": "25~28 Days",
         "price": "10,000 Kyats"
       }]
     },
@@ -3928,7 +3928,7 @@ const popupTextByProduct = {
     backText: "Back",
     steps: [
     "ဒါက Zoom ရဲ့ Pro subscription ပါ။ အဲ့တော့ 100P meeting တေစတဲ့ Pro subscription မာပါတဲ့ Features တေအကုန်ပါပါတယ်။ ပီးတော့ Private အကောင့်ပါ။ ဒီကပေးတဲ့အကောင့်ကို Zoom Official App or Web မာထည့်သုံးရုံပါပဲ။",
-    "38~42 Days ဆိုတာက 4,000 တန် 2 Weeks Plan ကို 3 ခါလဲပေးတာပါ။ ဒီ Plan ကိုဝယ်လိုက်ပီဆို ကျနော်က 2 Weeks အကောင့်တခုပေးမယ်။ အဲ့တာကုန်ရင် နောက်ထက် 2 Weeks အကောင့်။ အဲ့လို 14×3 လုပ်ပေးတာပါ။ Android,iOS,Mac,Windows အကုန်လုံးသုံးလို့ရပါတယ်။"
+    "25~28 Days ဆိုတာက 7,000 တန် 2 Weeks Plan ကို 2 ခါ Renew ပေးတာပါ။ Android,iOS,Mac,Windows အကုန်လုံးသုံးလို့ရပါတယ်။"
   ]
   },
   "Discord": {

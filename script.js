@@ -961,7 +961,7 @@
         "duration": "1 Week",
         "price": "4,000 Kyats"
       }, {
-        "duration": "30~35 Days",
+        "duration": "1 Month",
         "price": "15,000 Kyats"
       }, {
         "duration": "12 Months",
@@ -969,10 +969,10 @@
       }],
       "Private Own Mail": [{
         "duration": "1 Month",
-        "price": "18,000 Kyats"
+        "price": "Out Of Stock"
       }, {
         "duration": "1 Year",
-        "price": "180,000 Kyats"
+        "price": "Out Of Stock"
       }]
     },
     "AlightMotion": {
@@ -1013,11 +1013,15 @@
       }]
     },
     "Meitu": {
-      "Private": [{
+     "Private SVIP": [{
+       "duration": "1 Week",
+        "price": "4,500 Kyats"
+      }],
+      "Private VIP": [{
         "duration": "1 Month",
         "price": "21,000 Kyats"
       }],
-      "OwnMail": [{
+      "OwnMail VIP": [{
         "duration": "1 Month",
         "price": "22,000 Kyats"
       }]
@@ -1309,19 +1313,13 @@
       }]
     },
     "Grok": {
-      "Share Plan": [{
+      "OwnMail Plus": [{
         "duration": " 1 Month",
-        "price": "Out Of Stock"
+        "price": "55,000 Kyats"
       }],
-      "Private Plan": [{
-        "duration": "3 Days",
-        "price": "Out Of Stock"
-        }, {
-        "duration": "7 Days",
-        "price": "Out Of Stock"
-        }, {
-        "duration": "1 Month",
-        "price": "Out Of Stock"
+      "OwnMail Premium": [{
+        "duration": " 1 Month",
+        "price": "165,000 Kyats"
       }]
     },
   "Flow AI": {
@@ -1416,21 +1414,13 @@
     "YouTube Premium": {
       "Private": [{
         "duration": "3 Months",
-        "price": "22,000 Kyats"
-      }],
-      "OwnMail": [{
-        "duration": "3 Months",
-        "price": "18,000 Kyats"
-      }] 
+        "price": "25,000 Kyats"
+      }]
     },
      "YouTube Music": {
       "Private": [{
         "duration": "3 Months",
-        "price": "22,000 Kyats"
-      }],
-      "OwnMail": [{
-        "duration": "3 Months",
-        "price": "18,000 Kyats"
+        "price": "25,000 Kyats"
       }]
     },
      "Tidal Music": {
@@ -1506,17 +1496,9 @@
   }]
 },
     "Perplexity Ai": {
-      "Share": [{
-        "duration": "1 Week",
-        "price": "Out Of Stock"
-      }],
-      "Private": [{
-        "duration": "1 Week",
-        "price": "Out Of Stock"
-      }],
       "OwnMail Private": [{
         "duration": "1 Month",
-        "price": "Out Of Stock"
+        "price": "115,000 Kyats"
       }]
     },
     "BSTATION": {
@@ -1543,8 +1525,8 @@
     },
     "Duolingo Super": {
       "Individual Private": [{
-        "duration": "1 Year",
-        "price": "39,000 Kyats"
+        "duration": "1 Month",
+        "price": "5,000 Kyats"
       }]
     },
     "SCRIBD": {
@@ -3612,27 +3594,14 @@ const popupTextByProduct = {
     "Credit Cost ကရော?"
   ]
   },
-  "Perplexity Ai": {
-    title: "Perplexity Ai Info",
-    button: "Planတေကအများရီးပဲနားမလည်ဘူး။",
-    nextText: "ဘာတေကွာလဲ?",
-    backText: "Back",
-    steps: [
-    "တွေ့ရတဲ့တိုင်း Perplexity Ai မာရ္စေးချယ်စရာ Plan 3 ခုရှိပါတယ်။<br>Share,Private,OwnMail",
-    "ဘာတေကွာလဲဆိုရင် အရင်ဆုံး Perplexity Ai ဆိုတာဘာလဲပြောပြပါမယ်။ သူက ChatGpt, Gemini, Claude, Grok တို့လို့ Ai အစုံကိုတခုဝယ်ရုံနဲ့သုံးလို့ရမာပါ။ ခုပြောသွားတာတေရဲ့တကယ့် Website တေ App တေမာသုံးရတာတော့မဟုတ်ပါဘူး Model အနေနဲ့သုံးလို့တာကိုပြောတာပါ။",
-    "အဲ့တော့ Plan တေအကြောင်းဆက်ပြောပြပါမယ် Share ဆိုတာကသိတဲ့အတိုင်း 1 Device ပဲဝင်လို့ရမယ်။ တခြား User တေနဲ့တူတူ Share သုံးရမယ်။ Chat history တေရောနေမယ်။ Warranty 15ရက်ပေးထားပါတယ်။ ဒီ Ai ကလူသိလဲနဲသလို demand လဲနဲတာမလို့ Share ကရချင်မရမာပါ။",
-    "Private ဆိုတာကအကောင့်ကိုအပိုင်ရတာကျနော်ပေးတဲ့ Mail Pass ကို Perplexity App or Web မာထည့်သုံးရုံပဲ။ 5 Devices လောက်ထိသုံးလို့ရပါတယ်။ And Full warranty.",
-    "OwnMail ဆိုတာက Private နဲ့အကုန်တူတူပဲ။ ဒါပေမဲ့ကျနော်ပေးတဲ့အကောင့်ကိုသုံးရတာမဟုတ်ပဲ ဝယ်သူရဲ့ Email နဲ့လုပ်ပေးတာပါ။ သူလဲ Full warranty ပါပဲ။",
-    "Android ရော iOS ရော PC, Laptop အကုန်ရပါတယ်။ Official App and Website တေမာပဲသုံးရမာပါ"
-  ],
-    stepButtons: [
-    "ဘာတေကွာလဲ?",
-    "ဆက်ရန်",
-    "Private ဆိုတာက?",
-    "OwnMail ဆိုတာက?",
-    "All Devices<br>ရလား?"
+"Perplexity Ai": {
+  title: "Perplexity Ai Info",
+  button: "ဒါရှင်းပြပေးပါ။",
+  doneText: "ဟုတ်ပီဟုတ်ပီ",
+  steps: [
+    "ဒါက Perplexity Ai ရဲ့ Official Subscription ကိုဝယ်သူရဲ့အကောင့်နဲ့ OwnMail ဝယ်ပေးတာပါ။"
   ]
-  },
+},
   "Flow AI": {
     title: "Flow AI Info",
     button: "Plan 2 ခုကိုရှင်းပြပေးပါ။",
@@ -3911,16 +3880,14 @@ const popupTextByProduct = {
     "Quillbot ရဲ့ Premium subscription ပါ။ Share Plan ဖြစ်လို့ 1 Devices ပဲဝင်သုံးလို့ရပါတယ်။ Android, iOS, Windows, MacBook Support. Warranty 20 Days လဲပါပါတယ်။"
   ]
 },
-  "Grok": {
-    title: "Grok Info",
-    button: "ဒါရှင်းပြပေးပါ။",
-    nextText: "Private<div>ကရော?",
-    backText: "Back",
-    steps: [
-    "ဒါက Grok ရဲ့ Super Subscription ပါ။ Share Plan ဆိုတာက Phone တခုပဲဝင်သုံးလို့ရမာကိုပြောတာပါ။ 1 Device ထဲပဲသုံးလို့ရပါမယ်။ တခြား Share Plan ဝယ်ထားတဲ့သူတေနဲ့တူတူသုံးရမာပါ။ Warranty ကိုတော့ 20 Days ပေးထားပါတယ်။",
-    "Private Plan က 3 Devices ဝင်လို့ရပါတယ်။ Android, iOS, Window, Mac အကုန်ရပါတယ်။ Share ရော Private ရောကဒီကအကောင့်ပေးမာပါ။ ပေးတဲ့အကောင့်ကို Grok App or Website မာဝင်သုံးရုံပါပဲ။ Vpn လိုပါတယ်။ Private Plan ကတော့ Full Warranty ပါ။"
+"Grok": {
+  title: "Grok Info",
+  button: "ဒါရှင်းပြပေးပါ။",
+  doneText: "ဟုတ်ပီဟုတ်ပီ",
+  steps: [
+    "ဒါက Grok ရဲ့ Official Subscription ကိုဝယ်သူရဲ့အကောင့်နဲ့ OwnMail ဝယ်ပေးတာပါ။"
   ]
-  },
+},
   "Zoom": {
     title: "Zoom Info",
     button: "ဒါရှင်းပြပေးပါ။",
@@ -4597,9 +4564,19 @@ if (regionalProducts[productName]) {
           } else if (sectionName === 'Private (Own Mail)') {
             title = 'Private (Own Mail) <span style="background:#d4d4d8; color:#18181b; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #d4d4d8;">VIP Subscription</span>';
           }
-        } else if (productName === 'Meitu') {
-         if (sectionName === 'Private' || sectionName === 'OwnMail') {
-            title += ' <span style="background:#ff4d8d; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #ff4d8d;">VIP Subscription</span>';
+          } else if (productName === 'Grok') {
+         if (sectionName === 'OwnMail Plus') {
+            title = 'OwnMail <span style="background:#000000; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #666666;">Plus Subscription</span>';
+           } else if (sectionName === 'OwnMail Premium') {
+            title = 'OwnMail <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">Premium Subscription</span>';
+          } 
+          } else if (productName === 'Meitu') {
+         if (sectionName === 'Private SVIP') {
+            title = 'Private <span style="background:#fdba74; color:#431407; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #fdba74;">SVIP Subscription</span>';
+           } else if (sectionName === 'Private VIP') {
+            title = 'Private VIP <span style="background:#ff4d8d; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #ff4d8d;">VIP Subscription</span>';
+          } else if (sectionName === 'OwnMail VIP') {
+            title = 'OwnMail <span style="background:#ff4d8d; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #ff4d8d;">VIP Subscription</span>';
           }
          } else if (productName === 'PhotoRoom') {
          if (sectionName === 'Private') {
@@ -4625,10 +4602,7 @@ if (regionalProducts[productName]) {
          if (sectionName === 'Share' || sectionName === 'Private') {
             title += ' <span style="background:#5eead4; color:#042f2e; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #5eead4;">Starter Subscription</span>';
           }
-          } else if (productName === 'Grok') {
-         if (sectionName === 'Share Plan' || sectionName === 'Private Plan') {
-            title += ' <span style="background:#000000; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #666666;">Super Subscription</span>';
-          }
+
         } else if (productName === 'gojo4hw4') {
          if (sectionName === 'Personal Plus (Private)' || sectionName === 'Business Plus - Invite Own Email' || sectionName === 'Personal Plus(Full Warrenty)' || sectionName === 'Business Plus Own' || sectionName === 'Business Plus Own(Full Warranty)') {
             title += ' <span style="background:#000000; color:#00ff9c; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #00ff9c;">Plus</span>';
@@ -4661,7 +4635,7 @@ if (regionalProducts[productName]) {
             title += ' <span style="background:#1e90ff; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #1e90ff;">Private API Key</span>';
           }
           } else if (productName === 'Perplexity Ai') {
-         if (sectionName === 'Share' || sectionName === 'Private' || sectionName === 'OwnMail Private') {
+         if (sectionName === 'OwnMail Private') {
             title += ' <span style="background:#000000; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #666666;">Pro Subscription</span>';
           }
           } else if (productName === 'Telegram Premium') {
@@ -7180,21 +7154,23 @@ Full warranty for full duration.
 
 Private (Own Mail)
 Full warranty for full duration` + generalDetailsBlock,
-"Grok": `Share Plan
-One device only
-20 Days warranty.
+"Grok": `OwnMail Plus
+Official Subscription.
+Can Renew.
+Full warranty.
 
-Private Plan
-Full warranty for full duration.
-3 devices max.
-
-Private (Own Mail)
-Full warranty for full duration` + generalDetailsBlock,
-    "Meitu": `Private
+OwnMail Premium
+Official Subscription.
+Can Renew.
+Full warranty.` + generalDetailsBlock,
+    "Meitu": `Private SVIP
+    Full Warranty.
+    
+    Private VIP
     Full warranty.
     3 devices max.
     ကုန်ရင်လဲသက်တန်းတိုးလို့ရပါတယ်။
-    OwnMail
+    OwnMail VIP
     Full warranty.
     3 devices max.
     OwnMail ဝယ်တာမလို့ Account password ပေးဖို့လိုပါတယ်။ Account မရှိရင်တော့ ဒီကဖွင့်ပေးပါတယ်။
@@ -7363,14 +7339,16 @@ NotebookLM ဆိုတာက Google One Plus တို့ Gemini Plus ဝယ်
     "Claude Opus": `Private API Key\nFull warranty` + generalDetailsBlock,
     "Zoom": `Full warranty.\nAll pro features unlock.\nCan use 2-5 devices.` + generalDetailsBlock,
     "YouTube Premium": `Private (Individual Plan)
-Full warranty.
-No ads with all YouTube premium features.
+Full warranty For Premium Subscription.
+Full Warranty For Account Disable Error.
+No Warranty For Phone Verify.
 Including YouTube music.
 ဒီက ပေးတဲ့အကောင့်ကို ဝင်သုံးရမာပါ။
 မရှင်းတာရှိရင် Plan section မာရှင်းပြထားတာကိုသေချာပြန်ကြည့်ပေးပါ။` + generalDetailsBlock,
     "YouTube Music": `Private (Individual Plan)
-Full warranty.
-No ads with all YouTube premium features.
+Full warranty For Premium Subscription.
+Full Warranty For Account Disable Error.
+No Warranty For Phone Verify.
 ဒီက ပေးတဲ့အကောင့်ကို ဝင်သုံးရမာပါ။
 မရှင်းတာရှိရင် Plan section မာရှင်းပြထားတာကိုသေချာပြန်ကြည့်ပေးပါ။` + generalDetailsBlock,
 
@@ -7383,16 +7361,7 @@ No ads with all YouTube premium features.
 Gift Plan & Link Plan
 GiftPlan and Link Plan are same premium features.
 Contact admin for more details.` + generalDetailsBlock,
-    "Perplexity Ai": `Share
-One device only
-Full warranty.
-
-Private
-Can use up to 5 devices.
-Full warranty.
-ကုန်ရင်သက်တန်းတိုးလို့ရပါတယ်။
-
-OwnMail Private
+    "Perplexity Ai": `OwnMail Private
 Can use up to 5 devices.
 Full warranty.
 ကုန်ရင်သက်တန်းတိုးလို့ရပါတယ်။` + generalDetailsBlock,
@@ -7959,7 +7928,7 @@ if (productName === "Express Vpn" && item.section === "Share" && /^phone/i.test(
         Mod app မဟုတ်ပါဘူး။ Android only ပဲသူံးလို့ရပါတယ်။ Playstore က Official app မာပဲသုံးလို့ရမာပါ။`;
     if (!fullText) return null;
     const rawDetails = fullText.trim();
-    const sectionHeaders = /^(Share|Own Mail|OwnMail Private Business|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Pro|Private|Private Trial|Private Nitro|Private Basic|Private Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
+    const sectionHeaders = /^(Share|Own Mail|OwnMail Private Business|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Pro|Private VIP|OwnMail VIP|Private SVIP|Private|OwnMail Plus|OwnMail Premium|Private Trial|Private Nitro|Private Basic|Private Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
     const lines = rawDetails.split('\n').map(l => l.trim()).filter(l => l.length > 0);
     let targetSection = String(forceNoteSectionName).replace(/\s*\(.*\)/, '');
     if (productName === 'HBO Max') targetSection = item.section;
@@ -8228,7 +8197,7 @@ dom.checkout.nextBtn.style.display = "inline-flex";
 function formatDetails(raw) {
 
 const headers =
-  /^(Share|Private|Private Student Subscription|Private Trial|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Nitro|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
+  /^(Share|Private|Private Student Subscription|Private Trial|Sever Boost|OwnMail Invite Pro|Private VIP|OwnMail VIP|Private SVIP|OwnMail Invite Plus|Private Nitro|OwnMail Plus|OwnMail Premium|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
 
 
   const mainDetails = String(raw)

@@ -1093,19 +1093,44 @@
       }]
     },
     "Surfshark Vpn": {
-      "Share": [{
-        "duration": "Phone 3 Months",
+      "Share Mobile": [{
+        "duration": "3 Months",
         "price": "7,500 Kyats"
       }, {
-        "duration": "MacOs 3 Months",
+        "duration": "6 Months",
+        "price": "14,900 Kyats"
+      }, {
+        "duration": "12 Months",
+        "price": "29,000 Kyats"
+      }, {
+        "duration": "24 Months",
+        "price": "50,000 Kyats"
+      }],
+      "Share MacBook": [{
+        "duration": "3 Months",
         "price": "9,000 Kyats"
       }, {
-        "duration": "Linux 3 Months",
-        "price": "9,000 Kyats"
+        "duration": "6 Months",
+        "price": "17,900 Kyats"
+      }, {
+        "duration": "12 Months",
+        "price": "35,000 Kyats"
+      }, {
+        "duration": "24 Months",
+        "price": "60,000 Kyats"
       }],
-      "Private": [{
-        "duration": "2 Months",
-        "price": "Soon"
+      "Share Linux": [{
+        "duration": "3 Months",
+        "price": "9,000 Kyats"
+      }, {
+        "duration": "6 Months",
+        "price": "17,900 Kyats"
+      }, {
+        "duration": "12 Months",
+        "price": "35,000 Kyats"
+      }, {
+        "duration": "24 Months",
+        "price": "60,000 Kyats"
       }]
     },
     "Windows License": {
@@ -3413,15 +3438,14 @@ const popupTextByProduct = {
   ]
 },
   "Surfshark Vpn": {
-    title: "Surfshark Vpn Info",
-    button: "ဒါရှင်းပြပေးပါ။",
-    nextText: "Share ဆိုတာက?",
-    backText: "Back",
-    steps: [
-    "SurfShark Vpn မာရွေးချယ်စရာ Plan 2 ခုပဲရှိပါတယ်။ Share Plan & Private Plan.",
-    "Share Plan ဆိုတာကတခြား Share Plan ဝယ်ထားတဲ့ User တေနဲ့တူတူသုံးရမာပါ။ Private လဲမလိုဘူး Phone တခုပဲသုံးဖို့ဆိုတဲ့သူတေအတွက်အဆင်ပြေပါတယ်။ Mobile & Desktop ဆိုပီးဈေးတေကွာပါတယ်။ Warranty အနေနဲ့ 50 Days ပေးထားပါတယ်။ Private Plan ကိုတော့နောက်မရောင်းပေးပါမယ်ခုမရသေးပါဘူး။"
+  title: "Surfshark Vpn Info",
+  button: "ဒါရှင်းပြပေးပါ။",
+  doneText: "ဟုတ်ပီဟုတ်ပီ",
+  steps: [
+    "ဒါက SurfShark VPN ရဲ့ Official Starter Subscription ကိုကျနော်ကပြန် Share ရောင်းပေးတာမလို့ Full Warranty နဲ့ရောင်းပေးပါတယ်။"
   ]
 },
+  
   "Express Vpn": {
   title: "Express Vpn Info",
   button: "အရင်လို1လတေမရတော့ဘူးလား?",
@@ -4598,9 +4622,13 @@ if (regionalProducts[productName]) {
          if (sectionName === 'Private') {
             title += ' <span style="background:#1e90ff; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #1e90ff;">Pro Subscription</span>';
           }
-         } else if (productName === 'Surfshark Vpn') {
-         if (sectionName === 'Share' || sectionName === 'Private') {
-            title += ' <span style="background:#5eead4; color:#042f2e; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #5eead4;">Starter Subscription</span>';
+          } else if (productName === 'Surfshark Vpn') {
+         if (sectionName === 'Share Mobile') {
+            title = 'Share <span style="background:#5eead4; color:#042f2e; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #5eead4;">For Mobile</span>';
+           } else if (sectionName === 'Share MacBook') {
+            title = 'Share <span style="background:#5eead4; color:#042f2e; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #5eead4;">For MacBook</span>';
+          } else if (sectionName === 'Share Linux') {
+            title = 'Share <span style="background:#5eead4; color:#042f2e; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #5eead4;">For Linux</span>';
           }
 
         } else if (productName === 'gojo4hw4') {
@@ -7208,14 +7236,18 @@ Full warranty` + generalDetailsBlock,
     "Express Vpn": `Private
     Full warranty for full duration
     Up to 9 devices: 8 Phones & 1 PC or Laptop` + generalDetailsBlock,
-    "Surfshark Vpn": `Share
-75 Days Warranty.
-One device only
+    "Surfshark Vpn": `Share Mobile
+Full Warranty.
+One Mobile device only.
+Android & iOS
 
-Private
-10 Devices can use. 
-Support all device.
-Full warranty` + generalDetailsBlock,
+Share MacBook
+Full Warranty.
+One device only.
+
+Share Linux
+Full Warranty.
+One device only.` + generalDetailsBlock,
     "Windows License": `100% original license\nSupports 32/64-bit\nOriginal retail key` + generalDetailsBlock,
     "Microsoft 365": `Private
 Microsoft 365 ရဲ့ Personal Subscription ပါ။ OwnMail လို့ရေးမထားတာမလို့ဒီကအကောင့်ပေးတာပါ။ စာသေချာဖတ်ပီးမယူပေးကြပါဗျ။ Max 5 Devices လောက်ထိသုံးလို့ရပါတယ်။
@@ -7734,18 +7766,18 @@ Domain type nonrenewable
     }
     }
     if (productName === "Surfshark Vpn")
-   if (item.section === "Share" && item.duration.includes("Phone 2 Months")) {
+   if (item.section === "Share Mobile") {
     return `<div class="burmese-font">
-    50 Days Warranty.
-    One device only
-    Android or iOS Device တခုမာပဲသုံးလို့ရပါတယ်။ MacBook အတွက်ဆို 6000 တန်ကိုရွေးပါ။ Window, Linux တေဆိုရင် NordVPN ကိုရွေးပါ။
+    Full Warranty.
+    One device only.
+    Android or iOS Device တခုမာပဲသုံးလို့ရပါတယ်။ MacBook,Linux အတွက်ဆိုပြန်ထွက်ပီး Desktop Plan တေကိုရွေးပါ။ Window အတွက်ဆို NordVPN ကိုရွေးပါ။
 </div>`;
    }
     if (productName === "Surfshark Vpn")
-   if (item.section === "Share" && item.duration.includes("MacOs 2 Months")) {
+   if (item.section === "Share") {
     return `<div class="burmese-font">
-    75 Days Warranty.
-    One device only
+    Full Warranty.
+    One device only.
 </div>`;
    }
      if (productName === "ChatGPT") {
@@ -7928,7 +7960,7 @@ if (productName === "Express Vpn" && item.section === "Share" && /^phone/i.test(
         Mod app မဟုတ်ပါဘူး။ Android only ပဲသူံးလို့ရပါတယ်။ Playstore က Official app မာပဲသုံးလို့ရမာပါ။`;
     if (!fullText) return null;
     const rawDetails = fullText.trim();
-    const sectionHeaders = /^(Share|Own Mail|OwnMail Private Business|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Pro|Private VIP|OwnMail VIP|Private SVIP|Private|OwnMail Plus|OwnMail Premium|Private Trial|Private Nitro|Private Basic|Private Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
+    const sectionHeaders = /^(Share|Own Mail|OwnMail Private Business|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Pro|Share Mobile|Share MacBook|Share Linux|Private VIP|OwnMail VIP|Private SVIP|Private|OwnMail Plus|OwnMail Premium|Private Trial|Private Nitro|Private Basic|Private Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
     const lines = rawDetails.split('\n').map(l => l.trim()).filter(l => l.length > 0);
     let targetSection = String(forceNoteSectionName).replace(/\s*\(.*\)/, '');
     if (productName === 'HBO Max') targetSection = item.section;
@@ -8197,7 +8229,7 @@ dom.checkout.nextBtn.style.display = "inline-flex";
 function formatDetails(raw) {
 
 const headers =
-  /^(Share|Private|Private Student Subscription|Private Trial|Sever Boost|OwnMail Invite Pro|Private VIP|OwnMail VIP|Private SVIP|OwnMail Invite Plus|Private Nitro|OwnMail Plus|OwnMail Premium|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
+  /^(Share|Private|Private Student Subscription|Private Trial|Sever Boost|OwnMail Invite Pro|Private VIP|OwnMail VIP|Share Mobile|Share MacBook|Share Linux|Private SVIP|OwnMail Invite Plus|Private Nitro|OwnMail Plus|OwnMail Premium|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
 
 
   const mainDetails = String(raw)

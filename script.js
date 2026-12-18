@@ -604,6 +604,7 @@
     "Windows License": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-041-CB23.png",
     "Microsoft 365": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-A872-E8-C.png",
     "Netflix": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-0-F69823.png",
+    "Roblox": "https://ik.imagekit.io/dkdlgynlu/ICON%20_435C210_.png?updatedAt=1797572270717",
     "Disney+": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-FEB8336.png",
     "HBO Max": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-E7812-FA.png",
     "Prime Video": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-8750-DEF.png",
@@ -616,6 +617,7 @@
     "ChatGPT": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-6-CB3-A91-1.png",
     "Grok": "https://ik.imagekit.io/dkdlgynlu/ICON%20_1B59F27_.png",
     "Gemini Pro": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-906-D5-F0.png",
+    "Muse Ai": "https://ik.imagekit.io/dkdlgynlu/ICON%20_E52B746_.png?updatedAt=1797572270819",
     "Flow AI": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_A4B3FC6_.png?updatedAt=1768837724112",
     "NotebookLM": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_363313A_.png?updatedAt=1768837724010",
     "Zoom": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-5270010.png",
@@ -640,7 +642,6 @@
     "SCRIBD": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-2-FA4502.png",
     "WPS Office": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-49DAE75.png",
     "TradingView": "https://ik.imagekit.io/dkdlgynlu/Picsart-25-11-10-18-02-36-751.png",
-    "Chess.com": "https://ik.imagekit.io/dkdlgynlu/Chess.com",
     "Smule": "https://ik.imagekit.io/dkdlgynlu/Smulee?updatedAt=1788515244797",
     "Minecraft": "https://ik.imagekit.io/dkdlgynlu/Minecraftt?updatedAt=1788515324511",
     "TeraBox": "https://ik.imagekit.io/dkdlgynlu/Picsart-25-11-10-18-01-52-861.png",
@@ -1172,6 +1173,18 @@
        "price": "47,400 Kyats"
      }]
    },
+   "Roblox": {
+     "Robux": [{
+       "duration": "50 Robux",
+       "price": "2,750 Kyats"
+     }, {
+       "duration": "100 Robux",
+       "price": "5,500 Kyats"
+     }, {
+       "duration": "500 Robux",
+       "price": "27,500 Kyats"
+     }]
+   },
     "Disney+": {
       "Plan Basic": [{
         "duration": "Sharing 6U (Limited Screen)",
@@ -1335,6 +1348,22 @@
       "Head(Can Invite 5 Email)": [{
         "duration": "3 Months (+5 TB Storage)",
         "price": "Out Of Stock"
+      }]
+    },
+    "Muse Ai": {
+      "Private": [{
+        "duration": "1 Billion Token",
+        "price": "5,000 Kyats"
+      },{
+        "duration": "5 Billion Token",
+        "price": "10,000 Kyats"
+      },{
+        "duration": "31 Billion Token",
+        "price": "33,000 Kyats"
+      }],
+      "OwnMail": [{
+        "duration": "Refill 1 Billion",
+        "price": "5,000 Kyats"
       }]
     },
     "Grok": {
@@ -1611,33 +1640,6 @@
       "Private": [{
          "duration": "1 Week",
          "price": "4,000 Kyats"
-      }]
-    },
-    "Chess.com": {
-      "OwnMail Private Gold": [{
-         "duration": "1 Month",
-         "price": "20,000 Kyats"
-      }, {
-        "duration": "1 Year",
-        "price": "120,000 Kyats"
-      }],
-      "OwnMail Private Platinum": [{
-         "duration": "1 Month",
-         "price": "35,000 Kyats"
-      }, {
-        "duration": "1 Year",
-        "price": "149,000 Kyats"
-      }],
-      "OwnMail Private Diamond": [{
-         "duration": "1 Month",
-         "price": "50,000 Kyats"
-      }, {
-        "duration": "1 Year",
-        "price": "330,000 Kyats"
-      }],
-      "OwnMail Private Family": [{
-         "duration": "1 Year",
-         "price": "450,000 Kyats"
       }]
     },
     "Minecraft": {
@@ -2913,6 +2915,7 @@
     "Windows License": ["pc"],
     "Microsoft 365": ["pc", "android", "ios"],
     "Netflix": ["android", "ios", "pc", "tv"],
+    "Roblox": ["android", "ios", "pc", "tv"],
     "Disney+": ["android", "ios", "pc", "tv"],
     "HBO Max": ["android", "ios", "pc", "tv"],
     "Prime Video": ["android", "ios", "pc", "tv"],
@@ -2926,6 +2929,7 @@
     "ChatGPT": ["android", "ios", "pc"],
     "Grok": ["android", "ios", "pc"],
     "Gemini Pro": ["android", "ios", "pc"],
+    "Muse Ai": ["android", "ios", "pc"],
     "Claude": ["pc"],
     "DeepSeek": ["pc"],
     "Qwen": ["pc"],
@@ -2950,7 +2954,6 @@
     "QuillBot": ["android", "ios", "pc"],
     "TradingView": ["android", "ios", "pc"],
     "Smule": ["android", "ios", "pc"],
-    "Chess.com": ["android", "ios", "pc"],
     "PaySafeCard": [],
     "TikTok Official": ["android", "ios", "pc"],
     "TikTok Non Official": ["android", "ios", "pc"],
@@ -3651,6 +3654,14 @@ const popupTextByProduct = {
     "NotebookLM ကကျနော်လဲမသုံးဖူးလို့မပြောတတ်ပါဘူး။ ဒါပေမဲ့ Pro Plan ပါ။ Powered By Gemini ဆိုတာက ဒါဝယ်ရင် Gemini ကိုဝယ်တာနဲ့တူတူပဲလို့ပြောတာပါ။"
   ]
 },
+  "Muse Ai": {
+  title: "Muse Ai Info",
+  button: "ဒါရှင်းပြပေးပါ။",
+  doneText: "ဟုတ်ပီဟုတ်ပီ",
+  steps: [
+    "Private ကဒီဘက်က Readymade account ကိုပေးမာပါ Muse Ai app or Website မာဝင်သူံးရုံပါပဲ။ OwnMail Refill ဆိုတာက Private အကောင့်ဝယ်ပီးသားဖြစ်ဖြစ်ကိုယ့် OwnMail နဲ့အကောင့်ကိုဖြစ်ဖြစ်အကောင့်မပြောင်းပဲ Token ထက်ဖြည့်တာကိုပြောတာပါ။ Account Warranty 1Month စီပေးထားပါတယ်။"
+  ]
+},
   "Windows License": {
   title: "Windows License Info",
   button: "ဒါရှင်းပြပေးပါ။",
@@ -3770,6 +3781,14 @@ const popupTextByProduct = {
   doneText: "ဟုတ်ပီဟုတ်ပီ",
   steps: [
     "Crunchyroll က Anime တေကြည့်တဲ့ App ပါ။ ဒါကသူ့ရဲ့ Mega Fan Subscription ကို‌ Share ရောင်းပေးတာပါ။ 1 Device Only. All devices support except Tv."
+  ]
+},
+  "Roblox": {
+  title: "Roblox Info",
+  button: "ဒါရှင်းပြပေးပါ။",
+  doneText: "ဟုတ်ပီဟုတ်ပီ",
+  steps: [
+    "Username ပဲပေးရမာပါ။ GP Join, Account Password ပေးတာတေဘာမလုပ်စရာမလိုပါဘူး။ Waiting Time 1 to 5 Minutes."
   ]
 },
   "Spotify": {
@@ -4646,6 +4665,12 @@ if (regionalProducts[productName]) {
           } else if (sectionName === 'Head(Can Invite 5 Email)') {
             title = 'Head(Can Invite 5 Email) <span style="background:#67e8f9; color:#083344; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #67e8f9;">Pro Subscription</span>';
           }
+          } else if (productName === 'Muse Ai') {
+         if (sectionName === 'Private') {
+            title = 'Private <span style="background:#3b82f6; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #3b82f6;">Ai Agent</span>';
+           } else if (sectionName === 'OwnMail') {
+            title = 'OwnMail <span style="background:#3b82f6; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #3b82f6;">Ai Agent</span>';
+          }
           } else if (productName === 'Claude') {
          if (sectionName === 'Global API 30Days') {
             title += ' <span style="background:#f97316; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #f97316;">Private API Key</span>';
@@ -4680,6 +4705,10 @@ if (regionalProducts[productName]) {
           } else if (productName === 'Netflix') {
          if (sectionName === 'SemiPrivate Premium') {
             title = 'SemiPrivate <span style="background:#000000; color:#ff3131; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #ff3131;">Premium Subscription</span>';
+          }
+          } else if (productName === 'Roblox') {
+         if (sectionName === 'Robux') {
+            title = 'Robux <span style="background:#eab308; color:#1f1300; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #eab308;">Gift Plan</span>';
           }
           } else if (productName === 'Discord') {
          if (sectionName === 'Private Trial') {
@@ -4823,16 +4852,6 @@ if (regionalProducts[productName]) {
             title = 'Minecraft <span style="background:#ffd166; color:#2b1900; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #ffd166;">Deluxe Collection</span>';
           } else if (sectionName === 'Minecraft Ultimate Collection') {
             title = 'Minecraft <span style="background:#c084fc; color:#2e1065; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #c084fc;">Ultimate Collection</span>';
-          }
-          } else if (productName === 'Chess.com') {
-         if (sectionName === 'OwnMail Private Gold') {
-            title = 'OwnMail Private <span style="background:#d4af37; color:#1a1200; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #ffd700;">Gold Subscription</span>';
-          } else if (sectionName === 'OwnMail Private Platinum') {
-            title = 'OwnMail Private <span style="background:#dbeafe; color:#172554; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #ffffff;">Platinum Subscription</span>';
-          } else if (sectionName === 'OwnMail Private Diamond') {
-            title = 'OwnMail Private <span style="background:#bfdbfe; color:#1e3a8a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #93c5fd;">Diamond Subscription</span>';
-          } else if (sectionName === 'OwnMail Private Family') {
-            title = 'OwnMail Private <span style="background:#ffffff; color:#000000; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #ffffff;">Family Subscription</span>';
           }
           } else if (productName === 'Smule') {
          if (sectionName === 'Private') {
@@ -6877,6 +6896,139 @@ if (
 
   }
 }
+
+// --- ROBLOX: CUSTOM ROBUX AMOUNT ---
+if (productName === "Roblox") {
+  const MIN_ROBUX = 50;
+  const MAX_ROBUX = 100000;
+
+  const basePlan = productData["Roblox"]?.["Robux"]?.find(
+    plan => plan.duration === "50 Robux"
+  );
+
+  const basePrice = parseKyats(basePlan?.price);
+
+  const popularSection =
+    dom.views.product.querySelector(".popular-section");
+
+  if (popularSection && basePrice > 0) {
+    const kyatsPerRobux = basePrice / MIN_ROBUX;
+
+    const robuxHTML = `
+      <div class="plan-box">
+        <div class="plan-title">Custom Robux Amount</div>
+
+        <div style="padding:10px; display:flex; flex-direction:column; gap:10px;">
+
+          <label style="font-size:14px; color:#ccc;">
+            Enter Robux (50 - 100,000)
+          </label>
+
+          <div style="display:flex; gap:10px; align-items:center;">
+
+            <input
+              type="number"
+              id="robux-custom-input"
+              min="${MIN_ROBUX}"
+              max="${MAX_ROBUX}"
+              step="1"
+              placeholder="50-100000"
+              style="flex:1; min-width:0; width:0; padding:12px; border-radius:8px; border:1px solid rgba(255,255,255,0.2); background:rgba(255,255,255,0.05); color:white; font-size:16px;"
+            />
+
+            <div
+              id="robux-custom-price"
+              style="font-weight:bold; color:#00e676; text-align:right; white-space:nowrap;"
+            >
+              0 Kyats
+            </div>
+
+          </div>
+
+          <div style="font-size:12px; opacity:.75;">
+            Rate: ${kyatsPerRobux.toLocaleString("en-US")} Kyats / Robux
+          </div>
+
+          <button
+            id="btn-add-robux-custom"
+            class="btn btn-primary"
+            style="width:100%;"
+          >
+            Add to Cart
+          </button>
+
+        </div>
+      </div>
+    `;
+
+    popularSection.insertAdjacentHTML(
+      "beforebegin",
+      robuxHTML
+    );
+
+    const input =
+      document.getElementById("robux-custom-input");
+
+    const priceDisplay =
+      document.getElementById("robux-custom-price");
+
+    const addBtn =
+      document.getElementById("btn-add-robux-custom");
+
+    const isValid = amount =>
+      Number.isInteger(amount) &&
+      amount >= MIN_ROBUX &&
+      amount <= MAX_ROBUX;
+
+    const getPrice = amount =>
+      Math.round(amount * kyatsPerRobux);
+
+    input.addEventListener("input", () => {
+      const amount = Number(input.value);
+
+      if (!isValid(amount)) {
+        addBtn.style.backgroundColor = "#ff4444";
+        addBtn.textContent = "Limit: 50 - 100,000 whole Robux";
+        priceDisplay.textContent = "0 Kyats";
+        return;
+      }
+
+      addBtn.style.removeProperty("background-color");
+      addBtn.textContent = "Add to Cart";
+
+      priceDisplay.textContent =
+        formatKyats(getPrice(amount));
+    });
+
+    addBtn.addEventListener("click", () => {
+      const amount = Number(input.value);
+
+      if (!isValid(amount)) return;
+
+      const totalPrice = getPrice(amount);
+
+      addToCart({
+        product: "Roblox",
+        section: "Robux",
+        duration: `${amount} Robux`,
+        unitPrice: totalPrice,
+        priceText: formatKyats(totalPrice)
+      });
+
+      input.value = "";
+      priceDisplay.textContent = "0 Kyats";
+
+      addBtn.style.removeProperty("background-color");
+      addBtn.textContent = "Added!";
+
+      setTimeout(() => {
+        if (input.value === "") {
+          addBtn.textContent = "Add to Cart";
+        }
+      }, 1000);
+    });
+  }
+}
     
     // --- TELEGRAM STAR: CUSTOM STARS (like TikTok custom coins) ---
 if (productName === "Telegram Star") {
@@ -7261,6 +7413,10 @@ Microsoft 365 ရဲ့ Family Subscription ပါ။ ကျနော်ပေ�
 Own 1 profile you can use 2 devices.
 Tv Support.
 Full Warranty.` + generalDetailsBlock,
+    "Roblox": `Robux
+Username ပဲပေးရမာပါ။
+GP Join, Account Password ပေးတာတေဘာမလုပ်စရာမလိုပါဘူး။
+Waiting Time 1 to 5 Minutes.` + generalDetailsBlock,
 "Discord": `Private Trial
 This Plan can only be used on accounts that are at least one month old.
 The account have to never subscribed to Discord Nitro nor Nitro Basic. 
@@ -7370,6 +7526,11 @@ OwnMail Invite Plus
 NotebookLM ဆိုတာက Google One Plus တို့ Gemini Plus ဝယ်ရင်အလိုလိုပါပါတယ်။ Same Plan လို့ပြောတာပါ။ အဲ့တာကြောင့်ကိုယ်က Gemini Plus or Google One Plus ဝယ်ထားတာရှိရင်ထက်ဝယ်စရာမလိုပါဘူး။ Full warranty.` + generalDetailsBlock,
     "Claude Opus": `Private API Key\nFull warranty` + generalDetailsBlock,
     "Zoom": `Full warranty.\nAll pro features unlock.\nCan use 2-5 devices.` + generalDetailsBlock,
+    "Muse Ai": `Private
+    1 Month Warranty.
+    
+    OwnMail
+    1 Month Warranty.` + generalDetailsBlock,
     "YouTube Premium": `Private (Individual Plan)
 Full warranty For Premium Subscription.
 Full Warranty For Account Disable Error.
@@ -7960,7 +8121,7 @@ if (productName === "Express Vpn" && item.section === "Share" && /^phone/i.test(
         Mod app မဟုတ်ပါဘူး။ Android only ပဲသူံးလို့ရပါတယ်။ Playstore က Official app မာပဲသုံးလို့ရမာပါ။`;
     if (!fullText) return null;
     const rawDetails = fullText.trim();
-    const sectionHeaders = /^(Share|Own Mail|OwnMail Private Business|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Pro|Share Mobile|Share MacBook|Share Linux|Private VIP|OwnMail VIP|Private SVIP|Private|OwnMail Plus|OwnMail Premium|Private Trial|Private Nitro|Private Basic|Private Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
+    const sectionHeaders = /^(Share|Own Mail|OwnMail|Robux|OwnMail Private Business|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Pro|Share Mobile|Share MacBook|Share Linux|Private VIP|OwnMail VIP|Private SVIP|Private|OwnMail Plus|OwnMail Premium|Private Trial|Private Nitro|Private Basic|Private Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
     const lines = rawDetails.split('\n').map(l => l.trim()).filter(l => l.length > 0);
     let targetSection = String(forceNoteSectionName).replace(/\s*\(.*\)/, '');
     if (productName === 'HBO Max') targetSection = item.section;
@@ -8229,7 +8390,7 @@ dom.checkout.nextBtn.style.display = "inline-flex";
 function formatDetails(raw) {
 
 const headers =
-  /^(Share|Private|Private Student Subscription|Private Trial|Sever Boost|OwnMail Invite Pro|Private VIP|OwnMail VIP|Share Mobile|Share MacBook|Share Linux|Private SVIP|OwnMail Invite Plus|Private Nitro|OwnMail Plus|OwnMail Premium|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
+  /^(Share|Private|OwnMail|Robux|Private Student Subscription|Private Trial|Sever Boost|OwnMail Invite Pro|Private VIP|OwnMail VIP|Share Mobile|Share MacBook|Share Linux|Private SVIP|OwnMail Invite Plus|Private Nitro|OwnMail Plus|OwnMail Premium|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
 
 
   const mainDetails = String(raw)

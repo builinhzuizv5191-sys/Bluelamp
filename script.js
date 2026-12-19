@@ -970,7 +970,7 @@
       }],
       "Private Own Mail": [{
         "duration": "1 Month",
-        "price": "Out Of Stock"
+        "price": "18,000 Kyats"
       }, {
         "duration": "1 Year",
         "price": "Out Of Stock"

@@ -956,7 +956,7 @@
     "CapCut": {
       "Share": [{
         "duration": "1 Month",
-        "price": "Out Of Stock"
+        "price": "6,500 Kyats"
       }],
       "Private": [{
         "duration": "1 Week",
@@ -973,7 +973,7 @@
         "price": "18,000 Kyats"
       }, {
         "duration": "1 Year",
-        "price": "Out Of Stock"
+        "price": "180,000 Kyats"
       }]
     },
     "AlightMotion": {

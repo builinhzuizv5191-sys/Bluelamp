@@ -1020,11 +1020,11 @@
       }],
       "Private VIP": [{
         "duration": "1 Month",
-        "price": "21,000 Kyats"
+        "price": "22,600 Kyats"
       }],
       "OwnMail VIP": [{
         "duration": "1 Month",
-        "price": "22,000 Kyats"
+        "price": "23,600 Kyats"
       }]
     },
     "PicsArt": {

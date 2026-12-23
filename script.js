@@ -1006,11 +1006,11 @@
       }],
       "Private VIP": [{
         "duration": "1 Month",
-        "price": "21,000 Kyats"
+        "price": "22,600 Kyats"
       }],
       "Private (Own Mail)": [{
         "duration": "1 Month",
-        "price": "22,000 Kyats"
+        "price": "23,600 Kyats"
       }]
     },
     "Meitu": {

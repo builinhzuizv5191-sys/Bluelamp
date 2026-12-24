@@ -958,22 +958,26 @@
         "duration": "1 Month",
         "price": "6,500 Kyats"
       }],
-      "Private": [{
+      "Private Individual": [{
         "duration": "1 Week",
         "price": "4,000 Kyats"
       }, {
         "duration": "1 Month",
-        "price": "15,000 Kyats"
+        "price": "14,000 Kyats"
+      }],
+      "Private Team": [{
+        "duration": "1 Month",
+        "price": "16,500 Kyats"
       }, {
         "duration": "12 Months",
-        "price": "168,000 Kyats"
+        "price": "180,000 Kyats"
       }],
       "Private Own Mail": [{
         "duration": "1 Month",
         "price": "18,000 Kyats"
       }, {
         "duration": "1 Year",
-        "price": "180,000 Kyats"
+        "price": "198,000 Kyats"
       }]
     },
     "AlightMotion": {
@@ -4593,9 +4597,15 @@ if (regionalProducts[productName]) {
          if (sectionName === 'Share' || sectionName === 'Private') {
             title += ' <span style="background:#00ff9c; color:#002b1f; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 10px #00ff9c;">Pro Subscription</span>';
           }
-        } else if (productName === 'CapCut') {
-         if (sectionName === 'Share' || sectionName === 'Private' || sectionName === 'Private Own Mail') {
-            title += ' <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">Pro Subscription</span>';
+          } else if (productName === 'CapCut') {
+         if (sectionName === 'Share') {
+            title = 'Share <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">Team Pro</span>';
+          } else if (sectionName === 'Private Individual') {
+            title = 'Private <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">Individual Pro</span>';
+          } else if (sectionName === 'Private Team') {
+            title = 'Private <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">Team Pro</span>';
+          } else if (sectionName === 'Private Own Mail') {
+            title = 'Private Own Mail <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">Team Pro</span>';
           }
           } else if (productName === 'Wink') {
          if (sectionName === 'Private VIP') {
@@ -5071,7 +5081,7 @@ if (productName === 'Telegram Boosting') {
   }
 }
 return `
-  <div class="plan-box">
+  <div class="plan-box"${productName === "CapCut" ? ` data-capcut-section="${escapeHTML(sectionName)}"` : ""}>
     <div class="plan-title" ${style}>${title}</div>
     <div class="plan-rows">${rows}</div>
     ${telegramBoostCustomHTML}
@@ -6151,21 +6161,42 @@ globalAddBtn.addEventListener("click", () => {
 // --- CAPCUT: CUSTOM MONTHS ---
 if (productName === "CapCut") {
 
-  const CAPCUT_PRIVATE_SECTION = "Private";
+  const CAPCUT_TEAM_SECTION = "Private Team";
   const CAPCUT_OWNMAIL_SECTION = "Private Own Mail";
 
-  function getCapCutPrivateCustomPrice(months) {
-    if (months >= 1 && months <= 3) return months * 15000;
-    if (months >= 4 && months <= 8) return months * 14500;
-    if (months >= 9 && months <= 12) return months * 14000;
-    return 0;
+  function getCapCutMonthlyBase(section) {
+    const plan = productData.CapCut[section]?.find(
+      p => p.duration === "1 Month"
+    );
+
+    return parseKyats(plan?.price);
   }
 
-  function getCapCutOwnMailCustomPrice(months) {
-    if (months >= 1 && months <= 3) return months * 17000;
-    if (months >= 4 && months <= 9) return months * 16000;
-    if (months >= 10 && months <= 12) return months * 15000;
-    return 0;
+  function getCapCutCustomPrice(section, months) {
+    const base = getCapCutMonthlyBase(section);
+
+    if (
+      !(base > 0) ||
+      !Number.isInteger(months) ||
+      months < 1 ||
+      months > 12
+    ) return 0;
+
+    const team = section === CAPCUT_TEAM_SECTION;
+
+    // Minimum monthly price
+    const floor = team ? 15000 : 16500;
+
+    // 4 to 9 months
+    const middle = team ? 15500 : 17000;
+
+    // Calculate monthly rate
+    const rate =
+      months <= 3 ? base :
+      months <= 9 ? middle :
+      floor;
+
+    return months * Math.max(floor, rate);
   }
 
   function mountCapCutMonthsBox({
@@ -6250,28 +6281,9 @@ const html = `
 
   </div>
 `;
-const planBoxes =
-  dom.views.product.querySelectorAll(".plan-box");
-
-const targetPlanBox =
-  Array.from(planBoxes).find(box => {
-
-    const planTitle =
-      box.querySelector(".plan-title");
-
-    if (!planTitle) return false;
-
-    const cleanTitle =
-      planTitle.cloneNode(true);
-
-    cleanTitle
-      .querySelectorAll("span")
-      .forEach(span => span.remove());
-
-    return (
-      cleanTitle.textContent.trim() === section
-    );
-  });
+const targetPlanBox = Array.from(
+  dom.views.product.querySelectorAll("[data-capcut-section]")
+).find(box => box.dataset.capcutSection === section);
 
 if (!targetPlanBox) return;
 
@@ -6284,10 +6296,20 @@ targetPlanBox.insertAdjacentHTML(
     const priceDisplay = document.getElementById(priceId);
     const addBtn = document.getElementById(buttonId);
 
-    input.addEventListener("input", () => {
-      const months = parseInt(input.value, 10);
+    if (!(getCapCutMonthlyBase(section) > 0)) {
+      input.disabled = true;
+      input.placeholder = "—";
+      priceDisplay.textContent = "Out of stock";
+      priceDisplay.style.color = "#ff4444";
+      addBtn.disabled = true;
+      addBtn.textContent = "Out of stock";
+      return;
+    }
 
-      if (!months || months < 1 || months > 12) {
+    input.addEventListener("input", () => {
+      const months = Number(input.value);
+
+      if (!getPrice(months)) {
         addBtn.style.backgroundColor = "#ff4444";
         addBtn.textContent = "⚠️ Limit: 1 - 12";
         priceDisplay.textContent = "0 Kyats";
@@ -6301,11 +6323,9 @@ targetPlanBox.insertAdjacentHTML(
     });
 
     addBtn.addEventListener("click", () => {
-      const months = parseInt(input.value, 10);
-
-      if (!months || months < 1 || months > 12) return;
-
+      const months = Number(input.value);
       const totalPrice = getPrice(months);
+      if (!totalPrice) return;
 
       const item = {
         product: "CapCut",
@@ -6330,23 +6350,19 @@ targetPlanBox.insertAdjacentHTML(
     });
   }
 
-  mountCapCutMonthsBox({
-    title: "More Months (Private)",
-    section: CAPCUT_PRIVATE_SECTION,
-    inputId: "capcut-private-months-input",
-    priceId: "capcut-private-calc-price",
-    buttonId: "btn-add-capcut-private-months",
-    getPrice: getCapCutPrivateCustomPrice
-  });
-
-  mountCapCutMonthsBox({
-    title: "More Months (Private Own Mail)",
-    section: CAPCUT_OWNMAIL_SECTION,
-    inputId: "capcut-ownmail-months-input",
-    priceId: "capcut-ownmail-calc-price",
-    buttonId: "btn-add-capcut-ownmail-months",
-    getPrice: getCapCutOwnMailCustomPrice
-  });
+  for (const [section, id] of [
+    [CAPCUT_TEAM_SECTION, "team"],
+    [CAPCUT_OWNMAIL_SECTION, "ownmail"]
+  ]) {
+    mountCapCutMonthsBox({
+      title: `More Months (${section})`,
+      section,
+      inputId: `capcut-${id}-months-input`,
+      priceId: `capcut-${id}-calc-price`,
+      buttonId: `btn-add-capcut-${id}-months`,
+      getPrice: months => getCapCutCustomPrice(section, months)
+    });
+  }
 
 }
 
@@ -7243,10 +7259,15 @@ One device only. PC, Laptop မရပါ။
 Account Limit 1x Replacement.
 (we fully renew if Pro stops)
 
-Private
+Private Individual
+2 to 3 devices.
+Full warranty for Pro Subscription.
+ကုန်ရင်လဲ တစ်လ 16,500Ks နှုန်းနဲ့သက်တန်းတိုးလို့ရပါတယ်။
+
+Private Team
 2 to 3 devices.
 Full warranty for the entire plan duration.
-ကုန်ရင်လဲ တစ်လ 16,000Ks နှုန်းနဲ့သက်တန်းတိုးလို့ရပါတယ်။
+ကုန်ရင်လဲ တစ်လ 16,500Ks နှုန်းနဲ့သက်တန်းတိုးလို့ရပါတယ်။
 
 Private Own Mail
 2 to 3 devices.
@@ -7785,10 +7806,16 @@ Domain type nonrenewable
     // ================= CAPCUT CHECKOUT NOTES =================
     if (productName === "CapCut") {
       // Private 1 Month
-   if (item.section === "Private" && item.duration.includes("1 Month")) {
+   if (item.section === "Private Individual" && item.duration.includes("1 Month")) {
+    return `<div class="burmese-font"> 2 to 3 devices.
+    Full warranty for Pro Subscription.
+    ကုန်ရင်လဲ တစ်လ 16,500Ks နှုန်းနဲ့သက်တန်းတိုးလို့ရပါတယ်။
+    </div>`;
+   }
+   if (item.section === "Private Team" && item.duration.includes("1 Month")) {
     return `<div class="burmese-font"> 2 to 3 devices.
     Full warranty for the entire plan duration.
-    ကုန်ရင်လဲ တစ်လ 16,000Ks နှုန်းနဲ့သက်တန်းတိုးလို့ရပါတယ်။
+    ကုန်ရင်လဲ တစ်လ 16,500Ks နှုန်းနဲ့သက်တန်းတိုးလို့ရပါတယ်။
     </div>`;
    }
      
@@ -7819,7 +7846,7 @@ Domain type nonrenewable
 </div>`;
    }
     if (productName === "CapCut")
-   if (item.section === "Private" && item.duration.includes("1 Week")) {
+   if (item.section === "Private Individual" && item.duration.includes("1 Week")) {
     return `<div class="burmese-font">
     Full warranty for full duration.
     3 devices max.
@@ -8121,7 +8148,7 @@ if (productName === "Express Vpn" && item.section === "Share" && /^phone/i.test(
         Mod app မဟုတ်ပါဘူး။ Android only ပဲသူံးလို့ရပါတယ်။ Playstore က Official app မာပဲသုံးလို့ရမာပါ။`;
     if (!fullText) return null;
     const rawDetails = fullText.trim();
-    const sectionHeaders = /^(Share|Own Mail|OwnMail|Robux|OwnMail Private Business|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Pro|Share Mobile|Share MacBook|Share Linux|Private VIP|OwnMail VIP|Private SVIP|Private|OwnMail Plus|OwnMail Premium|Private Trial|Private Nitro|Private Basic|Private Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
+    const sectionHeaders = /^(Share|Private Individual|Private Team|Own Mail|OwnMail|Robux|OwnMail Private Business|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Pro|Share Mobile|Share MacBook|Share Linux|Private VIP|OwnMail VIP|Private SVIP|Private|OwnMail Plus|OwnMail Premium|Private Trial|Private Nitro|Private Basic|Private Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
     const lines = rawDetails.split('\n').map(l => l.trim()).filter(l => l.length > 0);
     let targetSection = String(forceNoteSectionName).replace(/\s*\(.*\)/, '');
     if (productName === 'HBO Max') targetSection = item.section;
@@ -8154,8 +8181,8 @@ if (productName === "Express Vpn" && item.section === "Share" && /^phone/i.test(
         } else if (item.section.includes("Private Whole Account")) {
           filteredNotes = filteredNotes.filter(line => line.includes("Private") || line.includes("5 Profile"));
         }
-      } else if (productName === 'CapCut') {
-        if (item.section === "Private") filteredNotes = filteredNotes.filter(line => !line.toLowerCase().includes("own mail"));
+       } else if (productName === 'CapCut') {
+        if (["Private Individual", "Private Team"].includes(item.section)) filteredNotes = filteredNotes.filter(line => !line.toLowerCase().includes("own mail"));
       } else if (productName === 'Netflix') {
         if (item.section === "Whole Account") filteredNotes = filteredNotes.filter(line => !line.includes("warrantyအပြည့်ပေး"));
       } else {
@@ -8390,7 +8417,7 @@ dom.checkout.nextBtn.style.display = "inline-flex";
 function formatDetails(raw) {
 
 const headers =
-  /^(Share|Private|OwnMail|Robux|Private Student Subscription|Private Trial|Sever Boost|OwnMail Invite Pro|Private VIP|OwnMail VIP|Share Mobile|Share MacBook|Share Linux|Private SVIP|OwnMail Invite Plus|Private Nitro|OwnMail Plus|OwnMail Premium|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
+  /^(Private|Private Individual|Private Team|Share|Private|OwnMail|Robux|Private Student Subscription|Private Trial|Sever Boost|OwnMail Invite Pro|Private VIP|OwnMail VIP|Share Mobile|Share MacBook|Share Linux|Private SVIP|OwnMail Invite Plus|Private Nitro|OwnMail Plus|OwnMail Premium|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
 
 
   const mainDetails = String(raw)

@@ -656,29 +656,11 @@
     "Domain": "https://ik.imagekit.io/dkdlgynlu/ICON%20_6176291_.png?updatedAt=1770475710430",
     "LightRoom": "https://ik.imagekit.io/dkdlgynlu/New-Project-52-75A8C0F.png",
     "Wattpad": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_DF63C42_.png",
-    "Photoshop": "https://ik.imagekit.io/dkdlgynlu/Photoshop%20_83C7623_.png",
-    "Adobe Creative Cloud": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_3DECB4E_.png?updatedAt=1766482936190",
     "HMA VPN": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_A5A675F_.png?updatedAt=1766482936062",
     "Crunchyroll": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_A70E5F8_.png",
     "Telegram Star": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_AEF396E_.png",
     "Google Play Gift Card": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_E847DAF_.png?updatedAt=1767023159606",
-    "Adobe Premiere Pro": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_C6AC5BD_.png?updatedAt=1768837723586",
-    "Adobe Illustrator": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_C1803E2_.png?updatedAt=1768837723546",
-    "Adobe After Effects": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_EDDA3E8_.png?updatedAt=1768837723640",
-    "Adobe Acrobat Pro": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_2F8B05A_.png?updatedAt=1768837722226",
-    "Adobe InDesign": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_B177A1B_.png?updatedAt=1768837723406",
-    "Adobe Audition": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_C04DA03_.png?updatedAt=1768837723617",
-    "Adobe Animate": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_DE488C6_.png?updatedAt=1768837723581",
-    "Adobe Dreamweaver": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_A940617_.png?updatedAt=1768837723688",
-    "Adobe Fresco": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_551D86A_.png?updatedAt=1768837723327",
-    "Adobe Media Encoder": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_64C8CFC_.png?updatedAt=1768837723673",
-    "Adobe Character Animator": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_0A8896F_.png?updatedAt=1768837723721",
-    "Adobe Firefly": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_88B2A40_.png?updatedAt=1768837723447",
-    "Adobe Bridge": "https://ik.imagekit.io/dkdlgynlu/ICON%20_A903907_.png?updatedAt=1768903201168",
-"Adobe Express": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_F486975_.png?updatedAt=1768837723481",
-"Adobe Capture": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_2256076_.png?updatedAt=1768837723698",
-"Adobe Aero": "https://ik.imagekit.io/dkdlgynlu/ICON%20_499A5C1_.png?updatedAt=1768903451221",
-"Adobe Fonts": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_7EAC5B9_.png?updatedAt=1768837723659",
+    "Adobe Express": "https://ik.imagekit.io/dkdlgynlu/Wattpad%20_F486975_.png?updatedAt=1768837723481",
     // GOOGLE PLAY REGIONS
     "Google Play Turkey": "https://ik.imagekit.io/dkdlgynlu/New%20Project%207%20_C5A9149_.png",
     "Google Play Indonesia": "https://ik.imagekit.io/dkdlgynlu/New%20Project%207%20_9D4756B_.png",
@@ -1279,7 +1261,7 @@
     "Google Drive": {
       "OwnMail Invite Pro": [{
         "duration": "3 Months (+ Gemini Pro)",
-        "price": "25,000 Kyats"
+        "price": "Out Of Stock"
       }],
       "OwnMail Invite Plus": [{
         "duration": "3 Months (+ Gemini Plus)",
@@ -1500,7 +1482,7 @@
     "Telegram Premium": {
       "SmS Fee": [{
         "duration": "1 Week",
-        "price": "8,000 Kyats"
+        "price": "10,000 Kyats"
       }],
       "Login": [{
         "duration": "1 Month",
@@ -1586,9 +1568,13 @@
       }]
     },
     "Duolingo Super": {
-      "Individual Private": [{
+      "Individual": [{
         "duration": "1 Month",
         "price": "5,000 Kyats"
+      }],
+      "Family Head": [{
+        "duration": "1 Month",
+        "price": "12,000 Kyats"
       }]
     },
     "SCRIBD": {
@@ -1627,11 +1613,11 @@
 "QuillBot": {
   "Share": [{
     "duration": "1 Month",
-    "price": "10,000 Kyats"
+    "price": "Out Of Stock"
   }],
   "Private": [{
     "duration": "1 Month",
-    "price": "23,000 Kyats"
+    "price": "Out Of Stock"
   }]
 },
     "TradingView": {
@@ -1706,11 +1692,11 @@
     "TikTok Official": {
       "Login method": [{
         "duration": "100 Coin",
-        "price": "5,800 Kyats"
+        "price": "6,500 Kyats"
       }],
     "NoLoginBoost": [{
       "duration": "100 Coin",
-      "price": "5,800 Kyats"
+      "price": "6,000 Kyats"
       }]
     },
     "TikTok Non Official": {
@@ -2041,57 +2027,22 @@
 },
     "LightRoom": {
       "Share": [{
+    "duration": "1 Month",
+    "price": "7,000 Kyats"
+      }, {
         "duration": "6 Months",
         "price": "30,000 Kyats"
-      }],
-      "App&Web Private": [{
-        "duration": "4 Months",
-        "price": "Out Of Stock"
-      }]
+      }, {
+    "duration": "9 Months",
+    "price": "40,000 Kyats"
+  }]
     },
-    "Photoshop": {
-      "Web Private": [{
-        "duration": "12 Months",
-        "price": "Out Of Stock"
-      }],
-      "App&Web Private": [{
-        "duration": "4 Months",
-        "price": "40,000 Kyats"
-      }]
-    },
-    "Adobe Creative Cloud": {
+    "Adobe Express": {
       "Private": [{
         "duration": "4 Months",
         "price": "40,000 Kyats"
       }]
     },
-    "Adobe Premiere Pro": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-    "Adobe Illustrator": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-    "Adobe After Effects": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-    "Adobe Acrobat Pro": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-    "Adobe InDesign": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-    "Adobe Audition": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-    "Adobe Animate": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-    "Adobe Dreamweaver": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-    "Adobe Fresco": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-    "Adobe Media Encoder": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-    "Adobe Character Animator": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-    "Adobe Firefly": { "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }] },
-   "Adobe Bridge": {
-  "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }]
-},
-"Adobe Express": {
-  "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }]
-},
-"Adobe Capture": {
-  "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }]
-},
-"Adobe Aero": {
-  "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }]
-},
-"Adobe Fonts": {
-  "Private": [{ "duration": "4 Months", "price": "40,000 Kyats" }]
-},
 
     "HMA VPN": {
       "Private": [{
@@ -2971,25 +2922,7 @@
     "Instagram Boosting": ["android", "ios", "pc"],
     "Custom Website Service": ["pc"],
     "LightRoom": ["android", "ios", "pc"],
-    "Photoshop": ["pc"],
-    "Adobe Creative Cloud": ["pc", "android", "ios"],
-    "Adobe Premiere Pro": ["pc"],
-    "Adobe Illustrator": ["pc", "ios"],
-    "Adobe After Effects": ["pc"],
-    "Adobe Acrobat Pro": ["pc", "android", "ios"],
-    "Adobe InDesign": ["pc"],
-    "Adobe Audition": ["pc"],
-    "Adobe Animate": ["pc"],
-    "Adobe Dreamweaver": ["pc"],
-    "Adobe Fresco": ["ios", "pc"],
-    "Adobe Media Encoder": ["pc"],
-    "Adobe Character Animator": ["pc"],
-    "Adobe Firefly": ["pc", "android", "ios"],
-    "Adobe Bridge": ["pc"],
 "Adobe Express": ["android", "ios", "pc"],
-"Adobe Capture": ["android", "ios"],
-"Adobe Aero": ["ios", "pc"],
-"Adobe Fonts": ["pc", "android", "ios"],
     "HMA VPN": ["pc", "android"],
     "Crunchyroll": ["android", "ios", "pc"],
     "Telegram Star": ["android", "ios", "pc"],
@@ -3036,27 +2969,6 @@
     "pc": '<i class="fa-solid fa-desktop"></i>',
     "tv": '<i class="fa-solid fa-tv"></i>'
   };
-
-  /* =========================
-    ADOBE GROUP (shared notes)
-    ========================= */
-const adobeGroup = [
-  "Photoshop",
-  "LightRoom",
-  "Adobe Creative Cloud",
-  "Adobe Premiere Pro",
-  "Adobe Illustrator",
-  "Adobe After Effects",
-  "Adobe Acrobat Pro",
-  "Adobe InDesign",
-  "Adobe Audition",
-  "Adobe Animate",
-  "Adobe Dreamweaver",
-  "Adobe Fresco",
-  "Adobe Media Encoder",
-  "Adobe Character Animator",
-  "Adobe Firefly"
-];
   
   /* =========================
       STATE
@@ -3221,26 +3133,9 @@ const helperDisabledProducts = [
   "TeraBox",
   "iCloud",
   "DouWan",
-  "Photoshop",
   "LightRoom",
-  "Premiere Pro",
-  "Illustrator",
-  "After Effects",
-  "Acrobat Pro",
-  "InDesign",
-  "Audition",
-  "Animate",
-  "Dreamweaver",
-  "Adobe Bridge",
-  "Adobe Express",
-  "Adobe Capture",
-  "Adobe Aero",
-  "Adobe Fonts",
-  "Fresco",
-  "Media Encoder",
-  "Character Animator",
-  "Firefly (AI)"
-];  
+  "Adobe Express"
+];
 
 let _helperTimer = null;
 
@@ -3982,7 +3877,7 @@ const popupTextByProduct = {
   button: "ဒါရှင်းပြပေးပါ။",
   doneText: "ဟုတ်ပီဟုတ်ပီ",
   steps: [
-    "Duolingo ရဲ့ Super Subscription ပါ။ ဝယ်သူရဲ့အကောင့်ကို Login ဝင်ပီးဝယ်ပေးတာပါ။ 3~5 Minutes လောက်ပဲကြာပါတယ်။ Warranty Included."
+    "Individual Subscription ကဒီဘက်ကအကောင့်ပေးမာပါ။ OwnMail မဟုတ်ပါဘူး။ Family Head က လဲဒီဘက်ကအကောင့်ပေးမာပါ 5 Email ပြန်ပီး Invite သုံးလိူ့ရပါတယ်။ Full Warranty."
   ]
 },
   "Google Drive": {
@@ -4578,12 +4473,8 @@ if (regionalProducts[productName]) {
             title = 'Private Own 9 Devices';
             style = 'style="color: #ffeb3b;"';
           }
-        } else if (productName === 'Photoshop' || productName === 'LightRoom' || productName.startsWith('Adobe ')) {
-          if (productName !== 'Adobe Creative Cloud' && sectionName === 'Private') {
+          } else if (productName === 'Adobe Express' && sectionName === 'Private') {
             title += ' <span style="background:#ffeb3b; color:#000; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 5px #ffeb3b;">Powered by CreativeCloud</span>';
-          } else if (sectionName === 'App&Web Private') {
-             title += ' <span style="background:#ffeb3b; color:#000; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 5px #ffeb3b;">Powered by CreativeCloud</span>';
-          }
           } else if (productName === 'Flow AI') {
          if (sectionName === 'OwnMail Invite Pro') {
             title = 'OwnMail Invite <span style="background:#000000; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #00eaff;">Pro Subscription</span>';
@@ -4890,7 +4781,7 @@ if (regionalProducts[productName]) {
             title = 'Private Head <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">5,000 GB</span>';
           }
           } else if (productName === 'Duolingo Super') {
-         if (sectionName === 'Family Head' || sectionName === 'Individual Private') {
+         if (sectionName === 'Family Head' || sectionName === 'Individual') {
             title += ' <span style="background:#2e1065; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #c084fc;">Super Subscription</span>';
           }
           } else if (productName === 'Spotify') {
@@ -5094,6 +4985,12 @@ return `
   <div class="plan-box"${productName === "CapCut" ? ` data-capcut-section="${escapeHTML(sectionName)}"` : ""}>
     <div class="plan-title" ${style}>${title}</div>
     <div class="plan-rows">${rows}</div>
+
+    ${productName === "TikTok Official" &&
+      ["Login method", "NoLoginBoost"].includes(sectionName)
+      ? `<div data-tiktok-coins="${escapeHTML(sectionName)}"></div>`
+      : ""}
+
     ${telegramBoostCustomHTML}
   </div>
 `;
@@ -6609,102 +6506,138 @@ function getNetflixUhdCustomPrice(months) {
   mountNetflixUhdMonthsBox();
 }
    
-    // --- TIKTOK OFFICIAL: CUSTOM COINS (like Google Play custom amount) ---
+// --- TIKTOK OFFICIAL: CUSTOM COINS ---
 if (productName === "TikTok Official") {
-  // Use your existing price as base: 100 Coin = 5,500 Kyats
-  const basePriceText = productData["TikTok Official"]?.["Login method"]?.[0]?.price;
-  const baseCoinsText = productData["TikTok Official"]?.["Login method"]?.[0]?.duration;
+  const boxes = dom.views.product.querySelectorAll(
+    "[data-tiktok-coins]"
+  );
 
-  const basePrice = parseKyats(basePriceText) || 5500; // fallback
-  const baseCoinsMatch = String(baseCoinsText || "").match(/(\d+)/);
-  const baseCoins = baseCoinsMatch ? parseInt(baseCoinsMatch[1], 10) : 100; // fallback
+  for (const box of boxes) {
 
-  // Kyats per coin (example: 5500/100 = 55)
-  const kyatsPerCoin = Math.max(1, Math.round(basePrice / baseCoins));
+    const section = box.dataset.tiktokCoins;
 
-  // You can change these limits if you want
-  const MIN_COINS = 100;
-  const MAX_COINS = 100000;
+    const plan = productData[productName][section]?.find(
+      p => p.duration === "100 Coin"
+    );
 
-  const tiktokCoinsHTML = `
-    <div class="plan-box">
-      <div class="plan-title">Custom Coins (TikTok Official)</div>
-      <div style="padding:10px; display:flex; flex-direction:column; gap:10px;">
-        <label style="font-size:14px; color:#ccc;">Enter Coins (${MIN_COINS} - ${MAX_COINS})</label>
+    const base = parseKyats(plan?.price);
 
-        <div style="display:flex; gap:10px;">
+    // Automatic stock protection
+    if (!(base > 0)) continue;
+
+    const label =
+      section === "Login method"
+        ? "Login"
+        : "No Login";
+
+    box.innerHTML = `
+      <div style="
+        display:grid;
+        gap:10px;
+        padding:14px 10px;
+      ">
+
+        <strong>
+          Custom Coins (${label})
+        </strong>
+
+        <small>
+          100 – 100,000 coins · ${base / 100} Ks per coin
+        </small>
+
+        <div style="
+          display:flex;
+          align-items:center;
+          gap:10px;
+        ">
+
           <input
             type="number"
-            id="tiktok-coins-input"
-            min="${MIN_COINS}"
-            max="${MAX_COINS}"
-            placeholder="${MIN_COINS}-${MAX_COINS}"
-            style="flex:1; padding:12px; border-radius:8px; border:1px solid rgba(255,255,255,0.2); background:rgba(255,255,255,0.05); color:white; font-size:16px;"
-          />
-          <div id="tiktok-calc-price" style="align-self:center; font-weight:bold; color:#00e676; min-width:120px; text-align:right;">
+            min="100"
+            max="100000"
+            step="1"
+            aria-label="${label} coins"
+            placeholder="100–100000"
+            style="
+              flex:1;
+              min-width:0;
+              padding:12px;
+              border-radius:8px;
+              border:1px solid #ffffff33;
+              background:#ffffff0d;
+              color:white;
+              font-size:16px;
+            "
+          >
+
+          <output style="
+            color:#00e676;
+            font-weight:bold;
+          ">
             0 Kyats
-          </div>
+          </output>
+
         </div>
 
-        <div style="font-size:12px; opacity:.75; line-height:1.4;">
-          Rate: ~${kyatsPerCoin} Kyats / Coin
-        </div>
-
-        <button id="btn-add-tiktok-coins" class="btn btn-primary" style="width:100%;">
+        <button
+          type="button"
+          class="btn btn-primary"
+          disabled
+        >
           Add to Cart
         </button>
+
       </div>
-    </div>
-  `;
+    `;
 
-  const popularSection = dom.views.product.querySelector(".popular-section");
-  if (popularSection) {
-    popularSection.insertAdjacentHTML("beforebegin", tiktokCoinsHTML);
+    const input = box.querySelector("input");
+    const price = box.querySelector("output");
+    const button = box.querySelector("button");
 
-    const input = document.getElementById("tiktok-coins-input");
-    const priceDisplay = document.getElementById("tiktok-calc-price");
-    const addBtn = document.getElementById("btn-add-tiktok-coins");
+    function update() {
 
-    input.addEventListener("input", () => {
-      const coins = parseInt(input.value, 10);
+      const coins = Number(input.value);
 
-      if (!coins || coins < MIN_COINS || coins > MAX_COINS) {
-        addBtn.style.backgroundColor = "#ff4444";
-        addBtn.textContent = `⚠️ Limit: ${MIN_COINS} - ${MAX_COINS}`;
-        priceDisplay.textContent = "0 Kyats";
-        return;
-      }
+      const valid =
+        Number.isInteger(coins) &&
+        coins >= 100 &&
+        coins <= 100000;
 
-      addBtn.style.removeProperty("background-color");
-      addBtn.textContent = "Add to Cart";
+      const total = valid
+        ? Math.round(coins * base / 100)
+        : 0;
 
-      const totalPrice = coins * kyatsPerCoin;
-      priceDisplay.textContent = formatKyats(totalPrice);
-    });
+      price.textContent = formatKyats(total);
 
-    addBtn.addEventListener("click", () => {
-      const coins = parseInt(input.value, 10);
-      if (!coins || coins < MIN_COINS || coins > MAX_COINS) return;
+      button.disabled = !valid;
 
-      const totalPrice = coins * kyatsPerCoin;
+      button.textContent =
+        valid || !input.value
+          ? "Add to Cart"
+          : "Enter 100–100,000 whole coins";
 
-      const item = {
-        product: "TikTok Official",
-        section: "Login method",
-        duration: `${coins} Coin`,
-        unitPrice: totalPrice,
-        priceText: formatKyats(totalPrice)
-      };
+      return total;
+    }
 
-      addToCart(item);
+    input.addEventListener("input", update);
 
-      // ✅ RESET after add
+    button.addEventListener("click", () => {
+
+      const total = update();
+
+      if (!total) return;
+
+      addToCart({
+        product: productName,
+        section,
+        duration: `${Number(input.value)} Coin`,
+        unitPrice: total,
+        priceText: formatKyats(total)
+      });
+
       input.value = "";
-      priceDisplay.textContent = "0 Kyats";
-      addBtn.style.removeProperty("background-color");
+      update();
 
-      addBtn.textContent = "Added!";
-      setTimeout(() => (addBtn.textContent = "Add to Cart"), 1000);
     });
   }
 }
@@ -7598,12 +7531,11 @@ Full warranty.
 1 device only.
 3 Months Warranty.
 Mod app မဟုတ်ပါဘူး။ Android only ပဲသူံးလို့ရပါတယ်။ Playstore က Official app မာပဲသုံးလို့ရမာပါ။` + generalDetailsBlock,
-    "Duolingo Super": `Individual Private
+    "Duolingo Super": `Individual
     Full Warranty.
-    ဝယ်သူရဲ့အကောင့်ကိုဝင်ဝယ်ပေးတာပါ။
-    ကြာချိန် 3 to 5 Minutes.
-    ကျနော်‌တို့ဘက်ကပေးတဲ့အကောင့်ကိုယူလဲရပါတယ်။
-    ` + generalDetailsBlock,
+    Family Head
+    Can Invite 5 Email.
+    Full Warranty.` + generalDetailsBlock,
     "SCRIBD": `Private\nFull warranty for plan duration.` + generalDetailsBlock,
     "WPS Office": `Share
 20 Days warranty.
@@ -7669,49 +7601,7 @@ One device only.
 4 Months Warranty.
 Sharing account will mix projects with others user.
 ` + generalDetailsBlock,
-    "Photoshop": `Web Private
-warranty back free only.
 
-App&Web Private
-ဒါတေအကုန်လုံးပါမာပါ။သုံးလို့ရတဲ့ထဲမာ။
-Include Adobe Creative Cloud Pro
-With All Supported other apps like
-Photoshop — Photo Editing
-Lightroom / Lightroom Classic — Photo Editing
-Illustrator — Vector Design
-InDesign — Page Layout
-Premiere Pro — Video Editing
-After Effects — Motion Graphics
-Audition — Audio Editing
-Adobe Animate — Animation
-Character Animator — Animation
-Media Encoder — Media Encoding
-Adobe Fresco — Digital Drawing
-Adobe Express — Quick Design
-Adobe Capture — Asset Capture
-Dreamweaver — Web Development
-Adobe XD — UI/UX Design
-Acrobat Pro — PDF & Documents
-Adobe Firefly — Generative AI
-Adobe Fonts — Fonts
-Creative Cloud Libraries — Asset Management
-Adobe Portfolio — Portfolio Websites
-Behance — Creative Community` + generalDetailsBlock,
-    "Adobe Creative Cloud": `Adobe Creative Cloud မာဆိုရင်
-
-Photoshop → edit photos & images
-
-Illustrator → make logos & vector designs
-
-Premiere Pro → edit videos
-
-After Effects → add animations & effects
-
-InDesign → design posters, books, layouts
-
-Acrobat Pro → edit & sign PDFs
-
-စတဲ့ App တေရဲ့ Pro version တေအပြင်တခြား audio, animation, UI design, and content creationလုပ်ဖို့လိုတဲ့ Appတေပါပါမာပါ။` + generalDetailsBlock,
     "HMA VPN": `Private
     Can use devices max.
     Can't use on iOS devices.
@@ -8153,14 +8043,8 @@ if (productName === "Express Vpn" && item.section === "Share" && /^phone/i.test(
     return `Includes 5,000GB Google storage• Unlimited devices
     ဒါမဲ့ဝယ်ရင်စစချင်းသိထားရမာတေရှိပါတယ်။ Admin ပြောပြပါလိမ့်မယ်။`;
    }
-      const isAdobeProduct = adobeGroup.includes(productName);
-  const forceNoteProductName =
-    isAdobeProduct && productName !== "LightRoom"
-      ? "LightRoom"
-      : productName;
-
-  const forceNoteSectionName =
-    isAdobeProduct ? "App&Web Private" : item.section;
+  const forceNoteProductName = productName;
+  const forceNoteSectionName = item.section;
 
 
     if (productName === "TikTok Non Official" && item.section.toLowerCase().includes("livestream")) return null;
@@ -8171,7 +8055,7 @@ if (productName === "Express Vpn" && item.section === "Share" && /^phone/i.test(
         Mod app မဟုတ်ပါဘူး။ Android only ပဲသူံးလို့ရပါတယ်။ Playstore က Official app မာပဲသုံးလို့ရမာပါ။`;
     if (!fullText) return null;
     const rawDetails = fullText.trim();
-    const sectionHeaders = /^(Share|Private Individual|Private Team|Own Mail|OwnMail|Robux|OwnMail Private Business|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Pro|Share Mobile|Share MacBook|Share Linux|Private VIP|OwnMail VIP|Private SVIP|Private|OwnMail Plus|OwnMail Premium|Private Trial|Private Nitro|Private Basic|OwnMail Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
+    const sectionHeaders = /^(Share|Private Individual|Private Team|Own Mail|OwnMail|Robux|OwnMail Private Business|Sever Boost|OwnMail Invite Pro|OwnMail Invite Plus|Private Pro|Share Mobile|Share MacBook|Share Linux|Private VIP|OwnMail VIP|Private SVIP|Private|OwnMail Plus|OwnMail Premium|Private Trial|Private Nitro|Private Basic|OwnMail Student Subscription|Private Family Subscription|SemiPrivate Premium|Private OwnMail Go Subscription|Whole Account Standard|Whole Account Premium|SemiPrivate Standard|SemiPrivate|FullPrivate|Tinder Plus Share|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Views \(NoDrop\)|Likes \(NoDrop\)|Comment - Emoji Type|Comment - Custom Type|Package Plan|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Livestream Views|Comment - Impression Type|Comment - Custom Type|Video Views|Video Likes|Post Likes|Profile Followers|Page Followers|Live Stream Views|Video Views & Reels|Likes|Followers|Personal Plus \(Share\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business - Own|Private Own Mail|Private \(Own Mail\)|Base Service|1 Profile\(Semiprivate\)|5 Profiles\(Whole Account\)|Nitro Basic \(Key\)|Individual|Own Mail Invite|Sharing Pro|Plan Basic|Plan Premium|HBO MAX \(Premium\) 1 Month|Private Whole Account \(1 Month\)|1 Profile|Whole Account|OwnMail Private|Individual|Family Head|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Individual Plan|Business Own\(Full Warranty\)|Business Plus Own\(Full Warranty\)|Business Plus Own|Normal Plan|Family Head\(Can Invite 5 email\)|Invite Private|Web Private|App&Web Private|Pro Share|Pro Private|Lifetime Premium|Educational\(Invite\)|Individual Plan\(Private\)|Stars|Japan Region \(¥\)|US Region \(\$\)|UK Region \(£\)|Custom Amount|Turkey Region \(TL\)|Indonesia Region \(IDR\)|Brazil Region \(BRL\)|Korea Region \(₩\)|India Region \(₹\)|Australia Region \(A\$\)|Germany Region \(€\)|France Region \(€\)|Italy Region \(€\)|Switzerland Region \(CHF\)|Canada Region \(C\$\)|UAE Region \(AED\)|Poland Region \(PLN\)|Nitro \(Key\))/i;
     const lines = rawDetails.split('\n').map(l => l.trim()).filter(l => l.length > 0);
     let targetSection = String(forceNoteSectionName).replace(/\s*\(.*\)/, '');
     if (productName === 'HBO Max') targetSection = item.section;
@@ -8440,7 +8324,7 @@ dom.checkout.nextBtn.style.display = "inline-flex";
 function formatDetails(raw) {
 
 const headers =
-  /^(Private|Private Individual|Private Team|Share|Private|OwnMail|Robux|OwnMail Student Subscription|Private Trial|Sever Boost|OwnMail Invite Pro|Private VIP|OwnMail VIP|Share Mobile|Share MacBook|Share Linux|Private SVIP|OwnMail Invite Plus|Private Nitro|OwnMail Plus|OwnMail Premium|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
+  /^(Private|Private Individual|Private Team|Share|Private|OwnMail|Robux|OwnMail Student Subscription|Private Trial|Sever Boost|OwnMail Invite Pro|Private VIP|OwnMail VIP|Share Mobile|Share MacBook|Share Linux|Private SVIP|OwnMail Invite Plus|Private Nitro|OwnMail Plus|OwnMail Premium|Private Basic|Private Family Subscription|Private Own Mail|Private \(Own Mail\)|Private VIP|Private VIP Plus|Share Plan|Private OwnMail Go Subscription|Share Go Subscription|Private OwnMail Plus Subscription|Private Plan|Share Business|Own Mail|OwnMail Private Business|Private Pro|SemiPrivate Premium|SemiPrivate Standard|Whole Account|Plan Basic \(Limited Screen\)|Plan Premium \(No Limit\)|HBO MAX \(Premium\) 1 Month|Private Whole Account Standard\(1 Month\)|Private Whole Account Premium\(1 Month\)|Family Private|Individual Plan|Sharing \(2TB\)|Personal Plus \(Private\)|Business Plus - Invite Own Email|Business Plus Own|Business Plus Own\(Full Warranty\)|Head\(Can Invite 5 Email\)|OwnMail Invite|OwnMail Invite Pro|OwnMail Invite Plus|Private \(Individual Plan\)|Private API Key|Login|Gift Plan & Link Plan|Gift Plan|Link Plan|Nitro \(Key\)|OwnMail Private|Lifetime Premium|Family Head\(Can Invite 5 email\)|Invite Private|Account|My\.ID\/my\.id|Login method|Individual|Family Head|NoLoginBoost|Views \(NoDrop\)|Likes \(NoDrop\)|Package Plan|Base Service|Normal Plan|Web Private|App&Web Private|Tinder Plus Share|Livestream Views|Livestream Likes|Livestream Share|Post Views Cheapest|Post Views Normal|Post Views Quality|Positive Reactions|Negative Reactions|Custom Reactions|Members Premium|Members Normal|Comment - Impression Type|Comment - Custom Type|Video Views|Post Like|Profile Followers|Page follower|Live Stream Views|Video Views & Reels|Likes|Save|Reach|Followers|Pro Share|Pro Private|Educational|Individual|Stars|Japan Region|US Region|UK Region|Custom Amount|Turkey Region|Indonesia Region|Brazil Region|Korea Region|India Region|Australia Region|Germany Region|France Region|Italy Region|Switzerland Region|Canada Region|Poland Region|UAE Region)$/i;
 
 
   const mainDetails = String(raw)

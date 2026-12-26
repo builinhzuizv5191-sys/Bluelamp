@@ -1609,7 +1609,7 @@
 "DouWan": {
   "Private": [{
     "duration": "1 Year",
-    "price": "59,000 Kyats"
+    "price": "69,000 Kyats"
   }]
 },
 

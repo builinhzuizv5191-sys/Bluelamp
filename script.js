@@ -6437,11 +6437,11 @@ if (productName === "Apple Music") {
   const popularSection =
     dom.views.product.querySelector(".popular-section");
 
-  if (popularSection && price10K > 0) {
+  if (popularSection) {
 
     popularSection.insertAdjacentHTML(
       "beforebegin",
-      globalApiCustomHTML
+      appleMusicHTML
     );
 
     const input =
@@ -6816,7 +6816,7 @@ if (globalApiProducts.includes(productName)) {
   const popularSection =
     dom.views.product.querySelector(".popular-section");
 
-  if (popularSection) {
+  if (popularSection && price10K > 0) {
 
     popularSection.insertAdjacentHTML(
       "beforebegin",

@@ -942,24 +942,24 @@
       }],
       "Private Individual": [{
         "duration": "1 Week",
-        "price": "4,000 Kyats"
+        "price": "Out Of Stock"
       }, {
         "duration": "1 Month",
         "price": "14,500 Kyats"
       }],
       "Private Team": [{
         "duration": "1 Month",
-        "price": "16,500 Kyats"
+        "price": "Out Of Stock"
       }, {
         "duration": "12 Months",
-        "price": "180,000 Kyats"
+        "price": "Out Of Stock"
       }],
       "Private Own Mail": [{
         "duration": "1 Month",
-        "price": "18,000 Kyats"
+        "price": "Out Of Stock"
       }, {
         "duration": "1 Year",
-        "price": "198,000 Kyats"
+        "price": "Out Of Stock"
       }]
     },
     "AlightMotion": {
@@ -2039,8 +2039,12 @@
     },
     "Adobe Express": {
       "Private": [{
-        "duration": "4 Months",
-        "price": "40,000 Kyats"
+        "duration": "6 Months",
+        "price": "20,000 Kyats"
+      }],
+      "OwnMail": [{
+        "duration": "1 Year",
+        "price": "30,000 Kyats"
       }]
     },
 
@@ -3132,9 +3136,7 @@ const helperDisabledProducts = [
   "Telegram Star",
   "TeraBox",
   "iCloud",
-  "DouWan",
-  "LightRoom",
-  "Adobe Express"
+  "DouWan"
 ];
 
 let _helperTimer = null;
@@ -4473,8 +4475,6 @@ if (regionalProducts[productName]) {
             title = 'Private Own 9 Devices';
             style = 'style="color: #ffeb3b;"';
           }
-          } else if (productName === 'Adobe Express' && sectionName === 'Private') {
-            title += ' <span style="background:#ffeb3b; color:#000; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 5px #ffeb3b;">Powered by CreativeCloud</span>';
           } else if (productName === 'Flow AI') {
          if (sectionName === 'OwnMail Invite Pro') {
             title = 'OwnMail Invite <span style="background:#000000; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #00eaff;">Pro Subscription</span>';
@@ -4521,7 +4521,11 @@ if (regionalProducts[productName]) {
             title = 'OwnMail <span style="background:#000000; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #666666;">Plus Subscription</span>';
            } else if (sectionName === 'OwnMail Premium') {
             title = 'OwnMail <span style="background:#cbd5e1; color:#0f172a; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #cbd5e1;">Premium Subscription</span>';
-          } 
+          }
+          } else if (productName === 'LightRoom') {
+         if (sectionName === 'Share') {
+            title = 'Share <span style="background:#1e3a8a; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #60a5fa;">Lightroom</span>';
+           }
           } else if (productName === 'Meitu') {
          if (sectionName === 'Private SVIP') {
             title = 'Private <span style="background:#fdba74; color:#431407; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #fdba74;">SVIP Subscription</span>';
@@ -7598,8 +7602,8 @@ Normal Plan
 ဒါက Any kinds of Website ကိုလိုချင်တဲ့ functionတေfully functionalဖြစ်တဲ့ထိလုပ်ပေးမာပါ။ Custom Design packageဖြစ်လို့ Inspired Design တေစိတ်ကြိုက်ဖြစ်တဲ့ထိလုပ်‌ပေးမာပါ။ Website Codeတေက‌တော့အပိုင်မရပါဘူး။` + generalDetailsBlock,
     "LightRoom": `Share
 One device only.
-4 Months Warranty.
-Sharing account will mix projects with others user.
+Warranty Included.
+Share account will mix projects with others.
 ` + generalDetailsBlock,
 
     "HMA VPN": `Private
@@ -7707,6 +7711,28 @@ Domain type nonrenewable
     }
     }
 
+        if (productName === "LightRoom") {
+      // Private 1 Month
+   if (item.section === "Share" && item.duration.includes("1 Month")) {
+    return `One Device Only
+    25 Days Warranty.
+    Share account will mix project with others.
+    </div>`;
+   }
+   if (item.section === "Share" && item.duration.includes("6 Months")) {
+    return `One Device Only
+    5 Months Warranty.
+    Share account will mix project with others.
+    </div>`;
+   }
+     
+    if (item.section === "Share" && item.duration.includes("9 Months")) {
+    return `One Device Only
+    8 Months Warranty.
+    Share account will mix project with others.
+    </div>`;
+   }
+   }
     // ================= CAPCUT CHECKOUT NOTES =================
     if (productName === "CapCut") {
       // Private 1 Month

@@ -3341,6 +3341,22 @@ const popupTextByProduct = {
     "ဘာမရှင်းပြစရာမရှိပါဘူး။ Android ပဲသူံးလိူ့ရပါမယ်။ Playstore က official app ထဲမာပဲသုံးရမာပါ။ Share Planမို့လို့ 1 Device ပဲသုံးလိူ့ရပါမယ် Warranty 3လပေးပါတယ်။"
   ]
 },
+  "LightRoom": {
+  title: "LightRoom Info",
+  button: "ဒါကဘာလဲရှင်းပြပါ",
+  doneText: "Aww okok",
+  steps: [
+    "Share Plan ဖြစ်လို့ 1 Device ပဲဝင်သုံးလို့ရပါမယ်။ Project တေကရောမာပါကိုယ် Edit ထားတာတေသူများတေမြင်ရပါတယ်။ Android, iOS, Windows, MacBook အကုန်လုံးသုံးလို့ရပါတယ်။"
+  ]
+},
+  "Adobe Express": {
+  title: "Adobe Express Info",
+  button: "ဒါကဘာလဲရှင်းပြပါ",
+  doneText: "Aww okok",
+  steps: [
+    "Private ဆိုတာကဒီက Readymade Private account ပေးတာကိုဝင်သုံးရုံပါပဲ။ OwnMail ကဝယ်သူရဲ့ Account ထဲကို Login ဝင်ပီးဝယ်ပေးမာပါ။ Private Plan ကို 3Months warranty, OwnMail Plan ကို 6Months Warranty ပေးပါတယ်။"
+  ]
+},
   "NordVpn": {
   title: "NordVpn Info",
   button: "Planအကြောင်းရှင်းပြရန်နှိပ်ပါ",
@@ -4526,6 +4542,12 @@ if (regionalProducts[productName]) {
          if (sectionName === 'Share') {
             title = 'Share <span style="background:#1e3a8a; color:#ffffff; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #60a5fa;">Lightroom</span>';
            }
+         } else if (productName === 'Adobe Express') {
+         if (sectionName === 'Private') {
+            title = 'Private <span style="background:#fdba74; color:#431407; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #fdba74;">Premium Subscription</span>';
+          } else if (sectionName === 'OwnMail') {
+            title = 'OwnMail <span style="background:#fdba74; color:#431407; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #fdba74;">Premium Subscription</span>';
+          }
           } else if (productName === 'Meitu') {
          if (sectionName === 'Private SVIP') {
             title = 'Private <span style="background:#fdba74; color:#431407; padding:2px 6px; border-radius:4px; font-size:11px; margin-left:8px; font-weight:900; box-shadow:0 0 6px #fdba74;">SVIP Subscription</span>';
@@ -7535,6 +7557,11 @@ Full warranty.
 1 device only.
 3 Months Warranty.
 Mod app မဟုတ်ပါဘူး။ Android only ပဲသူံးလို့ရပါတယ်။ Playstore က Official app မာပဲသုံးလို့ရမာပါ။` + generalDetailsBlock,
+    "Adobe Express": `Private
+3 Months Warranty.
+
+OwnMail
+6 Months Warranty.` + generalDetailsBlock,
     "Duolingo Super": `Individual
     Full Warranty.
     Family Head

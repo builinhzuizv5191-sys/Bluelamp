@@ -1085,11 +1085,11 @@
     },
     "Surfshark Vpn": {
       "Share Mobile": [{
-        "duration": "3 Months",
-        "price": "7,500 Kyats"
+        "duration": "2 Months",
+        "price": "5,000 Kyats"
       }, {
-        "duration": "6 Months",
-        "price": "14,900 Kyats"
+        "duration": "4 Months",
+        "price": "9,900 Kyats"
       }, {
         "duration": "12 Months",
         "price": "29,000 Kyats"
@@ -1098,11 +1098,11 @@
         "price": "50,000 Kyats"
       }],
       "Share MacBook": [{
-        "duration": "3 Months",
-        "price": "9,000 Kyats"
+        "duration": "2 Months",
+        "price": "6,000 Kyats"
       }, {
         "duration": "6 Months",
-        "price": "17,900 Kyats"
+        "price": "11,900 Kyats"
       }, {
         "duration": "12 Months",
         "price": "35,000 Kyats"
@@ -1111,11 +1111,11 @@
         "price": "60,000 Kyats"
       }],
       "Share Linux": [{
-        "duration": "3 Months",
-        "price": "9,000 Kyats"
+        "duration": "2 Months",
+        "price": "6,000 Kyats"
       }, {
         "duration": "6 Months",
-        "price": "17,900 Kyats"
+        "price": "11,900 Kyats"
       }, {
         "duration": "12 Months",
         "price": "35,000 Kyats"
@@ -7383,16 +7383,16 @@ Full warranty` + generalDetailsBlock,
     Full warranty for full duration
     Up to 9 devices: 8 Phones & 1 PC or Laptop` + generalDetailsBlock,
     "Surfshark Vpn": `Share Mobile
-Full Warranty.
+Warranty included.
 One Mobile device only.
 Android & iOS
 
 Share MacBook
-Full Warranty.
+Warranty included.
 One device only.
 
 Share Linux
-Full Warranty.
+Warranty included.
 One device only.` + generalDetailsBlock,
     "Windows License": `100% original license\nSupports 32/64-bit\nOriginal retail key` + generalDetailsBlock,
     "Microsoft 365": `Private
@@ -7818,6 +7818,94 @@ Domain type nonrenewable
     1 Week Plan ဆိုတာက 5 To 7Days ရမာပါ။ အမြဲ 7Days မပြည့်နိုင်ပါဘူး။ 1 Month ထိပိုက်ဆံမသုံးချင်ပဲခု Project Export လုပ်ဖို့လိုတဲ့သူတေ Budget Plan အနေနဲ့ယူဖို့ထားပေးထားတာပါ။
 </div>`;
    }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share Mobile" && item.duration.includes("2 Months")) {
+    return `<div class="burmese-font">
+    50 Days Warranty.
+    One device only.
+    Android or iOS Device တခုမာပဲသုံးလို့ရပါတယ်။ MacBook,Linux အတွက်ဆိုပြန်ထွက်ပီး Desktop Plan တေကိုရွေးပါ။ Window အတွက်ဆို NordVPN ကိုရွေးပါ။
+</div>`;
+   }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share Mobile" && item.duration.includes("4 Months")) {
+    return `<div class="burmese-font">
+    110 Days Warranty.
+    One device only.
+    Android or iOS Device တခုမာပဲသုံးလို့ရပါတယ်။ MacBook,Linux အတွက်ဆိုပြန်ထွက်ပီး Desktop Plan တေကိုရွေးပါ။ Window အတွက်ဆို NordVPN ကိုရွေးပါ။
+</div>`;
+   }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share Mobile" && item.duration.includes("12 Months")) {
+    return `<div class="burmese-font">
+    Full Warranty.
+    One device only.
+    Android or iOS Device တခုမာပဲသုံးလို့ရပါတယ်။ MacBook,Linux အတွက်ဆိုပြန်ထွက်ပီး Desktop Plan တေကိုရွေးပါ။ Window အတွက်ဆို NordVPN ကိုရွေးပါ။
+</div>`;
+   }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share Mobile" && item.duration.includes("24 Months")) {
+    return `<div class="burmese-font">
+    Full Warranty.
+    One device only.
+    Android or iOS Device တခုမာပဲသုံးလို့ရပါတယ်။ MacBook,Linux အတွက်ဆိုပြန်ထွက်ပီး Desktop Plan တေကိုရွေးပါ။ Window အတွက်ဆို NordVPN ကိုရွေးပါ။
+</div>`;
+   }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share MacBook" && item.duration.includes("2 Months")) {
+    return `<div class="burmese-font">
+    50 Days Warranty.
+    One device only.
+</div>`;
+   }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share MacBook" && item.duration.includes("4 Months")) {
+    return `<div class="burmese-font">
+    110 Days Warranty.
+    One device only.
+</div>`;
+   }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share MacBook" && item.duration.includes("12 Months")) {
+    return `<div class="burmese-font">
+    Full Warranty.
+    One device only.
+</div>`;
+   }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share MacBook" && item.duration.includes("24 Months")) {
+    return `<div class="burmese-font">
+    Full Warranty.
+    One device only.
+</div>`;
+   }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share Linux" && item.duration.includes("2 Months")) {
+    return `<div class="burmese-font">
+    50 Days Warranty.
+    One device only.
+</div>`;
+   }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share Linux" && item.duration.includes("4 Months")) {
+    return `<div class="burmese-font">
+    110 Days Warranty.
+    One device only.
+</div>`;
+   }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share Linux" && item.duration.includes("12 Months")) {
+    return `<div class="burmese-font">
+    Full Warranty.
+    One device only.
+</div>`;
+   }
+  if (productName === "Surfshark Vpn")
+   if (item.section === "Share Linux" && item.duration.includes("24 Months")) {
+    return `<div class="burmese-font">
+    Full Warranty.
+    One device only.
+</div>`;
+   }
     if (productName === "PicsArt")
    if (item.section === "Private" && item.duration.includes("1 Week")) {
     return `<div class="burmese-font">
@@ -7919,21 +8007,7 @@ Domain type nonrenewable
     ကုန်ရင်လဲ 1Month 19,500Ks နဲ့သက်တန်းတိုးလို့ရပါတယ်။`;
     }
     }
-    if (productName === "Surfshark Vpn")
-   if (item.section === "Share Mobile") {
-    return `<div class="burmese-font">
-    Full Warranty.
-    One device only.
-    Android or iOS Device တခုမာပဲသုံးလို့ရပါတယ်။ MacBook,Linux အတွက်ဆိုပြန်ထွက်ပီး Desktop Plan တေကိုရွေးပါ။ Window အတွက်ဆို NordVPN ကိုရွေးပါ။
-</div>`;
-   }
-    if (productName === "Surfshark Vpn")
-   if (item.section === "Share") {
-    return `<div class="burmese-font">
-    Full Warranty.
-    One device only.
-</div>`;
-   }
+
      if (productName === "ChatGPT") {
     if (item.section === "Private OwnMail Go Subscription") {
     return `Official Plan.

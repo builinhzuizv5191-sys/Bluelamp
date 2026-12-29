@@ -938,14 +938,14 @@
     "CapCut": {
       "Share": [{
         "duration": "1 Month",
-        "price": "6,500 Kyats"
+        "price": "7,500 Kyats"
       }],
       "Private Individual": [{
         "duration": "1 Week",
         "price": "Out Of Stock"
       }, {
         "duration": "1 Month",
-        "price": "14,500 Kyats"
+        "price": "17,500 Kyats"
       }],
       "Private Team": [{
         "duration": "1 Month",

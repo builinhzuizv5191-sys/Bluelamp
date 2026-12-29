@@ -2076,10 +2076,10 @@
     "Telegram Star": {
       "Stars": [{
         "duration": "50 Stars",
-        "price": "4,400 Kyats"
+        "price": "4,950 Kyats"
       }, {
         "duration": "100 Stars",
-        "price": "8,800 Kyats"
+        "price": "9,900 Kyats"
       }]
     },
     "Google Play Gift Card": {

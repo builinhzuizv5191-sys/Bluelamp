@@ -2063,9 +2063,6 @@
     },
     "Crunchyroll": {
       "Share": [{
-        "duration": "2 Months",
-        "price": "10,000 Kyats"
-      }, {
         "duration": "4 Months",
         "price": "20,000 Kyats"
       }, {

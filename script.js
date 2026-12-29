@@ -1101,7 +1101,7 @@
         "duration": "2 Months",
         "price": "6,000 Kyats"
       }, {
-        "duration": "6 Months",
+        "duration": "4 Months",
         "price": "11,900 Kyats"
       }, {
         "duration": "12 Months",
@@ -1114,7 +1114,7 @@
         "duration": "2 Months",
         "price": "6,000 Kyats"
       }, {
-        "duration": "6 Months",
+        "duration": "4 Months",
         "price": "11,900 Kyats"
       }, {
         "duration": "12 Months",
@@ -7819,7 +7819,7 @@ Domain type nonrenewable
 </div>`;
    }
   if (productName === "Surfshark Vpn")
-   if (item.section === "Share Mobile" && item.duration.includes("2 Months")) {
+   if (item.section === "Share Mobile" && item.duration === "2 Months") {
     return `<div class="burmese-font">
     50 Days Warranty.
     One device only.
@@ -7827,7 +7827,7 @@ Domain type nonrenewable
 </div>`;
    }
   if (productName === "Surfshark Vpn")
-   if (item.section === "Share Mobile" && item.duration.includes("4 Months")) {
+   if (item.section === "Share Mobile" && item.duration === "4 Months") {
     return `<div class="burmese-font">
     110 Days Warranty.
     One device only.
@@ -7835,7 +7835,7 @@ Domain type nonrenewable
 </div>`;
    }
   if (productName === "Surfshark Vpn")
-   if (item.section === "Share Mobile" && item.duration.includes("12 Months")) {
+   if (item.section === "Share Mobile" && item.duration === "12 Months") {
     return `<div class="burmese-font">
     Full Warranty.
     One device only.
@@ -7843,69 +7843,32 @@ Domain type nonrenewable
 </div>`;
    }
   if (productName === "Surfshark Vpn")
-   if (item.section === "Share Mobile" && item.duration.includes("24 Months")) {
+   if (item.section === "Share Mobile" && item.duration === "24 Months") {
     return `<div class="burmese-font">
     Full Warranty.
     One device only.
     Android or iOS Device တခုမာပဲသုံးလို့ရပါတယ်။ MacBook,Linux အတွက်ဆိုပြန်ထွက်ပီး Desktop Plan တေကိုရွေးပါ။ Window အတွက်ဆို NordVPN ကိုရွေးပါ။
 </div>`;
    }
-  if (productName === "Surfshark Vpn")
-   if (item.section === "Share MacBook" && item.duration.includes("2 Months")) {
-    return `<div class="burmese-font">
-    50 Days Warranty.
-    One device only.
-</div>`;
-   }
-  if (productName === "Surfshark Vpn")
-   if (item.section === "Share MacBook" && item.duration.includes("4 Months")) {
-    return `<div class="burmese-font">
-    110 Days Warranty.
-    One device only.
-</div>`;
-   }
-  if (productName === "Surfshark Vpn")
-   if (item.section === "Share MacBook" && item.duration.includes("12 Months")) {
-    return `<div class="burmese-font">
-    Full Warranty.
-    One device only.
-</div>`;
-   }
-  if (productName === "Surfshark Vpn")
-   if (item.section === "Share MacBook" && item.duration.includes("24 Months")) {
-    return `<div class="burmese-font">
-    Full Warranty.
-    One device only.
-</div>`;
-   }
-  if (productName === "Surfshark Vpn")
-   if (item.section === "Share Linux" && item.duration.includes("2 Months")) {
-    return `<div class="burmese-font">
-    50 Days Warranty.
-    One device only.
-</div>`;
-   }
-  if (productName === "Surfshark Vpn")
-   if (item.section === "Share Linux" && item.duration.includes("4 Months")) {
-    return `<div class="burmese-font">
-    110 Days Warranty.
-    One device only.
-</div>`;
-   }
-  if (productName === "Surfshark Vpn")
-   if (item.section === "Share Linux" && item.duration.includes("12 Months")) {
-    return `<div class="burmese-font">
-    Full Warranty.
-    One device only.
-</div>`;
-   }
-  if (productName === "Surfshark Vpn")
-   if (item.section === "Share Linux" && item.duration.includes("24 Months")) {
-    return `<div class="burmese-font">
-    Full Warranty.
-    One device only.
-</div>`;
-   }
+  // --- SURFSHARK DESKTOP CHECKOUT NOTES ---
+  if (
+    productName === "Surfshark Vpn" &&
+    ["Share MacBook", "Share Linux"].includes(item.section)
+  ) {
+    const warranty = {
+      "2 Months": "50 Days Warranty.",
+      "4 Months": "110 Days Warranty.",
+      "12 Months": "Full Warranty.",
+      "24 Months": "Full Warranty."
+    }[item.duration];
+
+    if (warranty) {
+      return `<div class="burmese-font">
+        ${warranty}
+        One device only.
+      </div>`;
+    }
+  }
     if (productName === "PicsArt")
    if (item.section === "Private" && item.duration.includes("1 Week")) {
     return `<div class="burmese-font">
@@ -8257,7 +8220,14 @@ if (productName === "Express Vpn" && item.section === "Share" && /^phone/i.test(
     }
     const uniqueProductNotes = new Map();
     cart.forEach(item => {
-      const productKey = item.product + item.section;
+      const productKey =
+  item.product === "Surfshark Vpn"
+    ? JSON.stringify([
+        item.product,
+        item.section,
+        item.duration
+      ])
+    : item.product + item.section;
       let noteContent = getNoteForCartItem(item);
       if (noteContent) uniqueProductNotes.set(productKey, { item, noteContent });
     });
@@ -8322,7 +8292,7 @@ const noteLines = cleanedNoteContent
       <div class="note-product-top">
 
         <div class="note-product-title">
-          ${escapeHTML(item.product + ' • ' + item.section)}
+          ${escapeHTML(item.product + " • " + item.section + (item.product === "Surfshark Vpn" ? " • " + item.duration : ""))}
         </div>
 
         <div class="note-product-badge">

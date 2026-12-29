@@ -1061,8 +1061,8 @@
     },
     "Remini": {
       "Private": [{
-        "duration": "1 Week",
-        "price": "3,000 Kyats"
+        "duration": "1 Month",
+        "price": "10,000 Kyats"
       }]
     },
     "Express Vpn": {
@@ -1320,7 +1320,7 @@
       }],
       "Private OwnMail Plus Subscription": [{
         "duration": "1 Month",
-        "price": "122,000 Kyats"
+        "price": "120,000 Kyats"
       }]
     },
     "Gemini Pro": {

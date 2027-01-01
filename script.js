@@ -1166,13 +1166,13 @@
    "Roblox": {
      "Robux": [{
        "duration": "50 Robux",
-       "price": "2,900 Kyats"
+       "price": "3,100 Kyats"
      }, {
        "duration": "100 Robux",
-       "price": "5,800 Kyats"
+       "price": "6,200 Kyats"
      }, {
        "duration": "500 Robux",
-       "price": "29,000 Kyats"
+       "price": "31,000 Kyats"
      }]
    },
     "Disney+": {

@@ -1077,7 +1077,7 @@
         "price": "3,000 Ks"
       }, {
         "duration": "1 Month",
-        "price": "12,000 Kyats"
+        "price": "15,000 Kyats"
       }, {
         "duration": "3 Months",
         "price": "Out Of Stock"
